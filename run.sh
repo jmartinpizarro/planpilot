@@ -1,0 +1,1 @@
+./planpilot.sif -i benchmarks/blocks/demo-1.pddl --horizon 30
