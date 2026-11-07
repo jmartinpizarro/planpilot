@@ -1,0 +1,9 @@
+(define (problem BLOCKS-LIFTED-DEMO-2-INIT)
+  (:domain BLOCKS)
+
+  (:init
+    (clear ?x - block)
+    (clear ?y - block)
+    (clear ?z - block)
+  )
+)
