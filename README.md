@@ -59,11 +59,28 @@ To start interactive mode, use the following command: Then, navigation in the pl
 -  --lp-name LP_NAME     Name of intermediate logic program (lp) file.
 -  --encoding {exact,bounded}
                         Type of ASP encoding.
+-  --lifted-init LIFTED_INIT
+                        Path to a PDDL-like problem file containing a lifted
+                        :init. In this mode plasp processes the normal PDDL
+                        task directly and PlanPilot appends the lifted
+                        initial-state encoding.
 -  --abstract-time-steps
                         If true, it only reports that actions occur some time during the plans, but without specifying when.
 -  --script SCRIPT       The path to the fasb script; for non-interactive mode - requires fasb built in interpreter configuration.
 -  --dump-output         dump the output of tools.
 -  --cleanup             Clean all LP files in the folder after execution.
+
+For a lifted initial state, pass the normal task with `--instance` and the
+PDDL-like lifted `:init` file with `--lifted-init`:
+
+```bash
+./planpilot.py \
+  -d benchmarks/blocks/domain.pddl \
+  -i benchmarks/blocks/lifted-demo-1.pddl \
+  --lifted-init benchmarks/blocks/lifted-demo-1.lifted \
+  --horizon 2 \
+  --script scripts/count-sols.fasb
+```
 
 
 The program first encodes the planning problem as an answer set program using

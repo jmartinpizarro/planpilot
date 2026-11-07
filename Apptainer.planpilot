@@ -25,6 +25,7 @@ Stage: run
     /tools/bin/plasp /tools/bin/plasp
     /tools/bin/fasb-x86_64-unknown-linux-gnu/ /tools/bin/fasb-x86_64-unknown-linux-gnu/
     /tools/utils.py /tools/utils.py
+    /tools/lifted_init.py /tools/lifted_init.py
     /tools/planpilot.py /tools/planpilot.py
     /tools/scripts/ /tools/scripts/
     /tools/translate/ /tools/translate/

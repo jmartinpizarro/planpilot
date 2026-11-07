@@ -2,3 +2,4 @@ domains/
 *.sif
 output.sas
 instance.lp
+__pycache__/

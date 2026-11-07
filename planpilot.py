@@ -49,7 +49,15 @@ def run_fd_translator(domain, instance):
         exit(process.returncode)
 
 
-def run_plasp(domain, instance, lp, encoding, dump_output, pddl_instance=True):
+def run_plasp(
+    domain,
+    instance,
+    lp,
+    encoding,
+    dump_output,
+    pddl_instance=True,
+    lifted_init=None,
+):
     binary_path = fix_path("bin/plasp")
     command = [binary_path, "translate", instance]  # SAS+ instance
     if pddl_instance:
@@ -109,6 +117,17 @@ def run_plasp(domain, instance, lp, encoding, dump_output, pddl_instance=True):
     if process.returncode != 0:
         print(error)
         exit(process.returncode)
+
+    if lifted_init:
+        from lifted_init import generate_lifted_init
+
+        logger.info(f"Using lifted initial state '{lifted_init}'...")
+        with open(lp, "a") as lp_file:
+            lp_file.write("\n%%%%%%% lifted initial state instance\n")
+            lp_file.write(generate_lifted_init(lifted_init, instance))
+            lp_file.write("\n%%%%%%% lifted initial state encoding\n")
+            with open(fix_path("encodings/lifted-initial-state.lp")) as encoding_file:
+                lp_file.write(encoding_file.read())
 
 
 def run_fasb(lp, horizon, script=None):
@@ -281,19 +300,40 @@ if __name__ == "__main__":
         sys.stderr.write("Error: Instance file does not exist.\n")
         sys.exit()
 
-    if args.is_pddl_instance:
-        logger.info("Running translator...")
-        run_fd_translator(args.domain, args.instance)
-        args.instance = "output.sas"
-        # run_plasp(
-        #     args.domain,
-        #     args.instance,
-        #     args.lp_name,
-        #     args.encoding,
-        #     args.dump_output)
+    if args.lifted_init:
+        if not args.is_pddl_instance:
+            sys.stderr.write("Error: --lifted-init requires a PDDL instance.\n")
+            sys.exit(1)
+        if not os.path.isfile(args.lifted_init):
+            sys.stderr.write("Error: Lifted initial-state file does not exist.\n")
+            sys.exit(1)
 
-    logger.info("Running plasp...")
-    run_plasp("", args.instance, args.lp_name, args.encoding, args.dump_output, False)
+        logger.info(f"[PlanPilot] :: Using lifted initial state: {args.lifted_init}")
+        logger.info("Running plasp directly on the PDDL task...")
+        run_plasp(
+            args.domain,
+            args.instance,
+            args.lp_name,
+            args.encoding,
+            args.dump_output,
+            pddl_instance=True,
+            lifted_init=args.lifted_init,
+        )
+    else:
+        logger.info("[PlanPilot] :: Using grounded initial state.")
+        if args.is_pddl_instance:
+            logger.info("Running translator...")
+            run_fd_translator(args.domain, args.instance)
+            args.instance = "output.sas"
+            # run_plasp(
+            #     args.domain,
+            #     args.instance,
+            #     args.lp_name,
+            #     args.encoding,
+            #     args.dump_output)
+
+        logger.info("Running plasp...")
+        run_plasp("", args.instance, args.lp_name, args.encoding, args.dump_output, False)
 
     logger.info("Running fasb...")
     run_fasb(args.lp_name, args.horizon, args.script)

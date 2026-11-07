@@ -87,6 +87,11 @@ def parse_arguments():
         help="Type of ASP encoding.",
     )
     parser.add_argument(
+        "--lifted-init",
+        type=str,
+        help="Path to a PDDL-like problem file containing a lifted :init.",
+    )
+    parser.add_argument(
         "--abstract-time-steps",
         action="store_true",
         help="If true, it only reports that actions occur some time during the plans, but "
@@ -137,7 +142,7 @@ def is_binary_available(binary_name):
     # Check if the binary exists in the current directory
     # TODO: change dir_binary to current_dir_binary?
     dir_binary = Path("bin/" + binary_name)
-    if current_dir_binary.is_file():
+    if dir_binary.is_file():
         return True
     # Check if the binary is in the PATH
     if shutil.which(binary_name):
