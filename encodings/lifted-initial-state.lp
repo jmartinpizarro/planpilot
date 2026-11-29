@@ -7,7 +7,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 % Choose one object for every lifted variable.
-1 { assignment(Variable, Object) : lifted_candidate(Variable, Object) } 1 :-
+1 { assignment(Variable, Object) : has(Object, type("object")) } 1 :-
     lifted_variable(Variable).
 
 % Ground arguments of lifted atoms.

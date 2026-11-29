@@ -152,10 +152,6 @@ def to_asp(lifted: LiftedInit) -> str:
             "lifted_variable_type(%s, %s)."
             % (_asp_string(variable), _asp_string(lifted.variables[variable]))
         )
-        for obj in lifted.objects:
-            lines.append(
-                f"lifted_candidate({_asp_string(variable)}, constant({_asp_string(obj)}))."
-            )
 
     for atom_id, atom in enumerate(lifted.atoms):
         lines.append(f"lifted_atom({atom_id}, {_asp_string(atom.predicate)}).")
