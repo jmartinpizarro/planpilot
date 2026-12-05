@@ -124,7 +124,7 @@ def run_plasp(
         logger.info(f"Using lifted initial state '{lifted_init}'...")
         with open(lp, "a") as lp_file:
             lp_file.write("\n%%%%%%% lifted initial state instance\n")
-            lp_file.write(generate_lifted_init(lifted_init, instance))
+            lp_file.write(generate_lifted_init(lifted_init, instance, domain))
             lp_file.write("\n%%%%%%% lifted initial state encoding\n")
             with open(fix_path("encodings/lifted-initial-state.lp")) as encoding_file:
                 lp_file.write(encoding_file.read())
