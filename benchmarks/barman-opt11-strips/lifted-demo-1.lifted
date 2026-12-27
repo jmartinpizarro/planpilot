@@ -1,0 +1,6 @@
+(define (problem barman-lifted-demo-1-init)
+ (:domain barman)
+ (:init
+  (ontable ?s - shot)
+  (contains shot1 ?i)
+))
