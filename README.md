@@ -74,12 +74,8 @@ For a lifted initial state, pass the normal task with `--instance` and the
 PDDL-like lifted `:init` file with `--lifted-init`:
 
 ```bash
-./planpilot.py \
-  -d benchmarks/blocks/domain.pddl \
-  -i benchmarks/blocks/lifted-demo-1.pddl \
-  --lifted-init benchmarks/blocks/lifted-demo-1.lifted \
-  --horizon 2 \
-  --script scripts/count-sols.fasb
+./planpilot.py -d benchmarks/barman-opt11-strips/domain-strips.pddl -i benchmarks/barman-opt11-strips/lifted-demo-1.pddl --lifted-init benchmarks/barman-opt11-strips/lifted-demo-1.lifted --horizon 10
+
 ```
 
 
