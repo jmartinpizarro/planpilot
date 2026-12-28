@@ -3,3 +3,5 @@ domains/
 output.sas
 instance.lp
 __pycache__/
+.venv/
+experiments/lifted_init_2026_12/runs/
