@@ -36,10 +36,34 @@ holds(derivedVariable(DerivedVariable), value(DerivedVariable, false), T) :- der
 :- occurs(Action, T), precondition(Action, Variable, Value), not holds(Variable, Value, T - 1).
 
 % Apply effects
-caused(Variable, Value, T) :-
+fired(Variable, Value, T) :-
 	occurs(Action, T),
 	postcondition(Action, Effect, Variable, Value),
 	holds(VariablePre, ValuePre, T - 1) : precondition(Effect, VariablePre, ValuePre).
+
+% PDDL semantics: when an action both deletes and adds an atom, the add wins
+% (e.g. the communicate actions of rovers delete and re-add channel_free). plasp
+% keeps both effects when it translates PDDL directly (the --lifted-init path),
+% and two values for one variable would make the action never applicable. SAS
+% tasks from the FD translator never fire both, so this changes nothing there.
+overridden(Variable, value(Variable, false), T) :- fired(Variable, value(Variable, true), T).
+caused(Variable, Value, T) :- fired(Variable, Value, T), not overridden(Variable, Value, T).
+
+% Like the FD translator, drop actions without any effect that changes the
+% state: an effect is a no-op when the precondition already requires its value,
+% or when it is a delete overridden by an add (e.g. move from a room to itself).
+% The FD translator removes such actions from SAS tasks, so this only matters
+% when plasp translates PDDL directly, and keeps plan counts of both paths equal.
+noopEffect(Action, effect(unconditional), Variable, Value) :-
+	postcondition(Action, effect(unconditional), Variable, Value),
+	precondition(Action, Variable, Value).
+noopEffect(Action, effect(unconditional), Variable, value(Variable, false)) :-
+	postcondition(Action, effect(unconditional), Variable, value(Variable, false)),
+	postcondition(Action, effect(unconditional), Variable, value(Variable, true)).
+effective(Action) :-
+	postcondition(Action, Effect, Variable, Value),
+	not noopEffect(Action, Effect, Variable, Value).
+:- occurs(Action, T), not effective(Action).
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % Inertia rules
