@@ -1,0 +1,1406 @@
+[
+ {
+  "name": "blocks-probBLOCKS-4-0-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-4-0.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-0-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-0-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-4-0-k1.pddl",
+  "horizon": 6,
+  "alba_horizon": 8,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear c)",
+    "type": "object",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-4-0-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-4-0.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-0-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-0-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-4-0-k2.pddl",
+  "horizon": 6,
+  "alba_horizon": 10,
+  "lifted_atoms": [
+   {
+    "atom": "(ontable ?lv1)",
+    "original": "(ontable c)",
+    "type": "object",
+    "candidates": 4
+   },
+   {
+    "atom": "(ontable ?lv2)",
+    "original": "(ontable d)",
+    "type": "object",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-4-0-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-4-0.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-0-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-0-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-4-0-k3.pddl",
+  "horizon": 6,
+  "alba_horizon": 12,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear a)",
+    "type": "object",
+    "candidates": 4
+   },
+   {
+    "atom": "(clear ?lv2)",
+    "original": "(clear d)",
+    "type": "object",
+    "candidates": 4
+   },
+   {
+    "atom": "(ontable ?lv3)",
+    "original": "(ontable d)",
+    "type": "object",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-4-1-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-4-1.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-1-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-1-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-4-1-k1.pddl",
+  "horizon": 10,
+  "alba_horizon": 12,
+  "lifted_atoms": [
+   {
+    "atom": "(on ?lv1 a)",
+    "original": "(on c a)",
+    "type": "object",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-4-1-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-4-1.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-1-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-1-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-4-1-k2.pddl",
+  "horizon": 10,
+  "alba_horizon": 14,
+  "lifted_atoms": [
+   {
+    "atom": "(ontable ?lv1)",
+    "original": "(ontable d)",
+    "type": "object",
+    "candidates": 4
+   },
+   {
+    "atom": "(on ?lv2 a)",
+    "original": "(on c a)",
+    "type": "object",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-4-1-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-4-1.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-1-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-1-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-4-1-k3.pddl",
+  "horizon": 10,
+  "alba_horizon": 16,
+  "lifted_atoms": [
+   {
+    "atom": "(ontable ?lv1)",
+    "original": "(ontable d)",
+    "type": "object",
+    "candidates": 4
+   },
+   {
+    "atom": "(on ?lv2 c)",
+    "original": "(on b c)",
+    "type": "object",
+    "candidates": 4
+   },
+   {
+    "atom": "(on a ?lv3)",
+    "original": "(on a d)",
+    "type": "object",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-4-2-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-4-2.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-2-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-2-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-4-2-k1.pddl",
+  "horizon": 6,
+  "alba_horizon": 8,
+  "lifted_atoms": [
+   {
+    "atom": "(ontable ?lv1)",
+    "original": "(ontable a)",
+    "type": "object",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-4-2-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-4-2.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-2-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-2-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-4-2-k2.pddl",
+  "horizon": 6,
+  "alba_horizon": 10,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear c)",
+    "type": "object",
+    "candidates": 4
+   },
+   {
+    "atom": "(ontable ?lv2)",
+    "original": "(ontable b)",
+    "type": "object",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-4-2-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-4-2.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-2-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-4-2-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-4-2-k3.pddl",
+  "horizon": 6,
+  "alba_horizon": 12,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear c)",
+    "type": "object",
+    "candidates": 4
+   },
+   {
+    "atom": "(clear ?lv2)",
+    "original": "(clear d)",
+    "type": "object",
+    "candidates": 4
+   },
+   {
+    "atom": "(on c ?lv3)",
+    "original": "(on c b)",
+    "type": "object",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-5-0-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-5-0.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-0-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-0-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-5-0-k1.pddl",
+  "horizon": 12,
+  "alba_horizon": 14,
+  "lifted_atoms": [
+   {
+    "atom": "(on e ?lv1)",
+    "original": "(on e b)",
+    "type": "object",
+    "candidates": 5
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-5-0-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-5-0.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-0-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-0-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-5-0-k2.pddl",
+  "horizon": 12,
+  "alba_horizon": 16,
+  "lifted_atoms": [
+   {
+    "atom": "(on c ?lv1)",
+    "original": "(on c e)",
+    "type": "object",
+    "candidates": 5
+   },
+   {
+    "atom": "(on ?lv2 b)",
+    "original": "(on e b)",
+    "type": "object",
+    "candidates": 5
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-5-0-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-5-0.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-0-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-0-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-5-0-k3.pddl",
+  "horizon": 12,
+  "alba_horizon": 18,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear c)",
+    "type": "object",
+    "candidates": 5
+   },
+   {
+    "atom": "(on ?lv2 b)",
+    "original": "(on e b)",
+    "type": "object",
+    "candidates": 5
+   },
+   {
+    "atom": "(on b ?lv3)",
+    "original": "(on b a)",
+    "type": "object",
+    "candidates": 5
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-5-1-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-5-1.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-1-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-1-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-5-1-k1.pddl",
+  "horizon": 10,
+  "alba_horizon": 12,
+  "lifted_atoms": [
+   {
+    "atom": "(ontable ?lv1)",
+    "original": "(ontable c)",
+    "type": "object",
+    "candidates": 5
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-5-1-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-5-1.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-1-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-1-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-5-1-k2.pddl",
+  "horizon": 10,
+  "alba_horizon": 14,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear b)",
+    "type": "object",
+    "candidates": 5
+   },
+   {
+    "atom": "(clear ?lv2)",
+    "original": "(clear c)",
+    "type": "object",
+    "candidates": 5
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-5-1-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-5-1.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-1-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-1-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-5-1-k3.pddl",
+  "horizon": 10,
+  "alba_horizon": 16,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear e)",
+    "type": "object",
+    "candidates": 5
+   },
+   {
+    "atom": "(ontable ?lv2)",
+    "original": "(ontable c)",
+    "type": "object",
+    "candidates": 5
+   },
+   {
+    "atom": "(on a ?lv3)",
+    "original": "(on a d)",
+    "type": "object",
+    "candidates": 5
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-5-2-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-5-2.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-2-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-2-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-5-2-k1.pddl",
+  "horizon": 16,
+  "alba_horizon": 18,
+  "lifted_atoms": [
+   {
+    "atom": "(ontable ?lv1)",
+    "original": "(ontable b)",
+    "type": "object",
+    "candidates": 5
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-5-2-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-5-2.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-2-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-2-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-5-2-k2.pddl",
+  "horizon": 16,
+  "alba_horizon": 20,
+  "lifted_atoms": [
+   {
+    "atom": "(on c ?lv1)",
+    "original": "(on c a)",
+    "type": "object",
+    "candidates": 5
+   },
+   {
+    "atom": "(on ?lv2 b)",
+    "original": "(on a b)",
+    "type": "object",
+    "candidates": 5
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-5-2-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-5-2.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-2-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-5-2-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-5-2-k3.pddl",
+  "horizon": 16,
+  "alba_horizon": 22,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear d)",
+    "type": "object",
+    "candidates": 5
+   },
+   {
+    "atom": "(ontable ?lv2)",
+    "original": "(ontable b)",
+    "type": "object",
+    "candidates": 5
+   },
+   {
+    "atom": "(on c ?lv3)",
+    "original": "(on c a)",
+    "type": "object",
+    "candidates": 5
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-6-0-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-6-0.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-0-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-0-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-6-0-k1.pddl",
+  "horizon": 12,
+  "alba_horizon": 14,
+  "lifted_atoms": [
+   {
+    "atom": "(ontable ?lv1)",
+    "original": "(ontable b)",
+    "type": "object",
+    "candidates": 6
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-6-0-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-6-0.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-0-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-0-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-6-0-k2.pddl",
+  "horizon": 12,
+  "alba_horizon": 16,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear f)",
+    "type": "object",
+    "candidates": 6
+   },
+   {
+    "atom": "(on f ?lv2)",
+    "original": "(on f e)",
+    "type": "object",
+    "candidates": 6
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-6-0-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-6-0.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-0-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-0-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-6-0-k3.pddl",
+  "horizon": 12,
+  "alba_horizon": 18,
+  "lifted_atoms": [
+   {
+    "atom": "(ontable ?lv1)",
+    "original": "(ontable b)",
+    "type": "object",
+    "candidates": 6
+   },
+   {
+    "atom": "(on ?lv2 e)",
+    "original": "(on f e)",
+    "type": "object",
+    "candidates": 6
+   },
+   {
+    "atom": "(on ?lv3 b)",
+    "original": "(on e b)",
+    "type": "object",
+    "candidates": 6
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-6-1-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-6-1.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-1-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-1-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-6-1-k1.pddl",
+  "horizon": 10,
+  "alba_horizon": 12,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear e)",
+    "type": "object",
+    "candidates": 6
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-6-1-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-6-1.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-1-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-1-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-6-1-k2.pddl",
+  "horizon": 10,
+  "alba_horizon": 14,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear c)",
+    "type": "object",
+    "candidates": 6
+   },
+   {
+    "atom": "(ontable ?lv2)",
+    "original": "(ontable e)",
+    "type": "object",
+    "candidates": 6
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-6-1-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-6-1.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-1-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-1-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-6-1-k3.pddl",
+  "horizon": 10,
+  "alba_horizon": 16,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear e)",
+    "type": "object",
+    "candidates": 6
+   },
+   {
+    "atom": "(clear ?lv2)",
+    "original": "(clear c)",
+    "type": "object",
+    "candidates": 6
+   },
+   {
+    "atom": "(ontable ?lv3)",
+    "original": "(ontable c)",
+    "type": "object",
+    "candidates": 6
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-6-2-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-6-2.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-2-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-2-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-6-2-k1.pddl",
+  "horizon": 20,
+  "alba_horizon": 22,
+  "lifted_atoms": [
+   {
+    "atom": "(on ?lv1 c)",
+    "original": "(on e c)",
+    "type": "object",
+    "candidates": 6
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-6-2-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-6-2.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-2-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-2-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-6-2-k2.pddl",
+  "horizon": 20,
+  "alba_horizon": 24,
+  "lifted_atoms": [
+   {
+    "atom": "(on f ?lv1)",
+    "original": "(on f e)",
+    "type": "object",
+    "candidates": 6
+   },
+   {
+    "atom": "(on e ?lv2)",
+    "original": "(on e c)",
+    "type": "object",
+    "candidates": 6
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-6-2-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-6-2.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-2-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-6-2-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-6-2-k3.pddl",
+  "horizon": 20,
+  "alba_horizon": 26,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear a)",
+    "type": "object",
+    "candidates": 6
+   },
+   {
+    "atom": "(on ?lv2 e)",
+    "original": "(on f e)",
+    "type": "object",
+    "candidates": 6
+   },
+   {
+    "atom": "(on ?lv3 c)",
+    "original": "(on e c)",
+    "type": "object",
+    "candidates": 6
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-7-0-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-7-0.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-0-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-0-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-7-0-k1.pddl",
+  "horizon": 20,
+  "alba_horizon": 22,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear e)",
+    "type": "object",
+    "candidates": 7
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-7-0-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-7-0.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-0-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-0-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-7-0-k2.pddl",
+  "horizon": 20,
+  "alba_horizon": 24,
+  "lifted_atoms": [
+   {
+    "atom": "(on ?lv1 g)",
+    "original": "(on e g)",
+    "type": "object",
+    "candidates": 7
+   },
+   {
+    "atom": "(on ?lv2 c)",
+    "original": "(on f c)",
+    "type": "object",
+    "candidates": 7
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-7-0-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-7-0.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-0-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-0-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-7-0-k3.pddl",
+  "horizon": 20,
+  "alba_horizon": 26,
+  "lifted_atoms": [
+   {
+    "atom": "(on ?lv1 g)",
+    "original": "(on e g)",
+    "type": "object",
+    "candidates": 7
+   },
+   {
+    "atom": "(on ?lv2 a)",
+    "original": "(on b a)",
+    "type": "object",
+    "candidates": 7
+   },
+   {
+    "atom": "(on a ?lv3)",
+    "original": "(on a f)",
+    "type": "object",
+    "candidates": 7
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-7-1-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-7-1.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-1-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-1-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-7-1-k1.pddl",
+  "horizon": 22,
+  "alba_horizon": 24,
+  "lifted_atoms": [
+   {
+    "atom": "(on c ?lv1)",
+    "original": "(on c d)",
+    "type": "object",
+    "candidates": 7
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-7-1-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-7-1.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-1-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-1-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-7-1-k2.pddl",
+  "horizon": 22,
+  "alba_horizon": 26,
+  "lifted_atoms": [
+   {
+    "atom": "(ontable ?lv1)",
+    "original": "(ontable g)",
+    "type": "object",
+    "candidates": 7
+   },
+   {
+    "atom": "(on ?lv2 g)",
+    "original": "(on a g)",
+    "type": "object",
+    "candidates": 7
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-7-1-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-7-1.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-1-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-1-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-7-1-k3.pddl",
+  "horizon": 22,
+  "alba_horizon": 28,
+  "lifted_atoms": [
+   {
+    "atom": "(on ?lv1 d)",
+    "original": "(on c d)",
+    "type": "object",
+    "candidates": 7
+   },
+   {
+    "atom": "(on ?lv2 b)",
+    "original": "(on d b)",
+    "type": "object",
+    "candidates": 7
+   },
+   {
+    "atom": "(on b ?lv3)",
+    "original": "(on b e)",
+    "type": "object",
+    "candidates": 7
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-7-2-k1",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-7-2.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-2-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-2-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-7-2-k1.pddl",
+  "horizon": 20,
+  "alba_horizon": 22,
+  "lifted_atoms": [
+   {
+    "atom": "(ontable ?lv1)",
+    "original": "(ontable f)",
+    "type": "object",
+    "candidates": 7
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-7-2-k2",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-7-2.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-2-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-2-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-7-2-k2.pddl",
+  "horizon": 20,
+  "alba_horizon": 24,
+  "lifted_atoms": [
+   {
+    "atom": "(ontable ?lv1)",
+    "original": "(ontable f)",
+    "type": "object",
+    "candidates": 7
+   },
+   {
+    "atom": "(ontable ?lv2)",
+    "original": "(ontable d)",
+    "type": "object",
+    "candidates": 7
+   }
+  ]
+ },
+ {
+  "name": "blocks-probBLOCKS-7-2-k3",
+  "domain": "blocks",
+  "base": "blocks:probBLOCKS-7-2.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/blocks/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-2-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/blocks-probBLOCKS-7-2-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/blocks-probBLOCKS-7-2-k3.pddl",
+  "horizon": 20,
+  "alba_horizon": 26,
+  "lifted_atoms": [
+   {
+    "atom": "(clear ?lv1)",
+    "original": "(clear b)",
+    "type": "object",
+    "candidates": 7
+   },
+   {
+    "atom": "(on b ?lv2)",
+    "original": "(on b c)",
+    "type": "object",
+    "candidates": 7
+   },
+   {
+    "atom": "(on ?lv3 d)",
+    "original": "(on a d)",
+    "type": "object",
+    "candidates": 7
+   }
+  ]
+ },
+ {
+  "name": "gripper-prob01-k1",
+  "domain": "gripper",
+  "base": "gripper:prob01.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/gripper/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob01-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob01-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/gripper-prob01-k1.pddl",
+  "horizon": 11,
+  "alba_horizon": 13,
+  "lifted_atoms": [
+   {
+    "atom": "(at ?lv1 rooma)",
+    "original": "(at ball1 rooma)",
+    "type": "object",
+    "candidates": 8
+   }
+  ]
+ },
+ {
+  "name": "gripper-prob01-k2",
+  "domain": "gripper",
+  "base": "gripper:prob01.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/gripper/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob01-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob01-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/gripper-prob01-k2.pddl",
+  "horizon": 11,
+  "alba_horizon": 15,
+  "lifted_atoms": [
+   {
+    "atom": "(free ?lv1)",
+    "original": "(free right)",
+    "type": "object",
+    "candidates": 8
+   },
+   {
+    "atom": "(at ball1 ?lv2)",
+    "original": "(at ball1 rooma)",
+    "type": "object",
+    "candidates": 8
+   }
+  ]
+ },
+ {
+  "name": "gripper-prob01-k3",
+  "domain": "gripper",
+  "base": "gripper:prob01.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/gripper/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob01-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob01-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/gripper-prob01-k3.pddl",
+  "horizon": 11,
+  "alba_horizon": 17,
+  "lifted_atoms": [
+   {
+    "atom": "(free ?lv1)",
+    "original": "(free left)",
+    "type": "object",
+    "candidates": 8
+   },
+   {
+    "atom": "(at ball4 ?lv2)",
+    "original": "(at ball4 rooma)",
+    "type": "object",
+    "candidates": 8
+   },
+   {
+    "atom": "(at ?lv3 rooma)",
+    "original": "(at ball1 rooma)",
+    "type": "object",
+    "candidates": 8
+   }
+  ]
+ },
+ {
+  "name": "gripper-prob02-k1",
+  "domain": "gripper",
+  "base": "gripper:prob02.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/gripper/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob02-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob02-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/gripper-prob02-k1.pddl",
+  "horizon": 17,
+  "alba_horizon": 19,
+  "lifted_atoms": [
+   {
+    "atom": "(at ball2 ?lv1)",
+    "original": "(at ball2 rooma)",
+    "type": "object",
+    "candidates": 10
+   }
+  ]
+ },
+ {
+  "name": "gripper-prob02-k2",
+  "domain": "gripper",
+  "base": "gripper:prob02.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/gripper/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob02-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob02-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/gripper-prob02-k2.pddl",
+  "horizon": 17,
+  "alba_horizon": 21,
+  "lifted_atoms": [
+   {
+    "atom": "(free ?lv1)",
+    "original": "(free right)",
+    "type": "object",
+    "candidates": 10
+   },
+   {
+    "atom": "(at ball6 ?lv2)",
+    "original": "(at ball6 rooma)",
+    "type": "object",
+    "candidates": 10
+   }
+  ]
+ },
+ {
+  "name": "gripper-prob02-k3",
+  "domain": "gripper",
+  "base": "gripper:prob02.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/gripper/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob02-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob02-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/gripper-prob02-k3.pddl",
+  "horizon": 17,
+  "alba_horizon": 23,
+  "lifted_atoms": [
+   {
+    "atom": "(free ?lv1)",
+    "original": "(free right)",
+    "type": "object",
+    "candidates": 10
+   },
+   {
+    "atom": "(at ?lv2 rooma)",
+    "original": "(at ball6 rooma)",
+    "type": "object",
+    "candidates": 10
+   },
+   {
+    "atom": "(at ?lv3 rooma)",
+    "original": "(at ball4 rooma)",
+    "type": "object",
+    "candidates": 10
+   }
+  ]
+ },
+ {
+  "name": "gripper-prob03-k1",
+  "domain": "gripper",
+  "base": "gripper:prob03.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/gripper/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob03-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob03-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/gripper-prob03-k1.pddl",
+  "horizon": 23,
+  "alba_horizon": 25,
+  "lifted_atoms": [
+   {
+    "atom": "(at ?lv1 rooma)",
+    "original": "(at ball1 rooma)",
+    "type": "object",
+    "candidates": 12
+   }
+  ]
+ },
+ {
+  "name": "gripper-prob03-k2",
+  "domain": "gripper",
+  "base": "gripper:prob03.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/gripper/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob03-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob03-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/gripper-prob03-k2.pddl",
+  "horizon": 23,
+  "alba_horizon": 27,
+  "lifted_atoms": [
+   {
+    "atom": "(at ball8 ?lv1)",
+    "original": "(at ball8 rooma)",
+    "type": "object",
+    "candidates": 12
+   },
+   {
+    "atom": "(at ball3 ?lv2)",
+    "original": "(at ball3 rooma)",
+    "type": "object",
+    "candidates": 12
+   }
+  ]
+ },
+ {
+  "name": "gripper-prob03-k3",
+  "domain": "gripper",
+  "base": "gripper:prob03.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/gripper/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob03-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/gripper-prob03-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/gripper-prob03-k3.pddl",
+  "horizon": 23,
+  "alba_horizon": 29,
+  "lifted_atoms": [
+   {
+    "atom": "(at ?lv1 rooma)",
+    "original": "(at ball6 rooma)",
+    "type": "object",
+    "candidates": 12
+   },
+   {
+    "atom": "(at ball3 ?lv2)",
+    "original": "(at ball3 rooma)",
+    "type": "object",
+    "candidates": 12
+   },
+   {
+    "atom": "(at ball1 ?lv3)",
+    "original": "(at ball1 rooma)",
+    "type": "object",
+    "candidates": 12
+   }
+  ]
+ },
+ {
+  "name": "rovers-p01-k1",
+  "domain": "rovers",
+  "base": "rovers:p01.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/rovers/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p01-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p01-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/rovers-p01-k1.pddl",
+  "horizon": 10,
+  "alba_horizon": 12,
+  "lifted_atoms": [
+   {
+    "atom": "(at_soil_sample ?lv1)",
+    "original": "(at_soil_sample waypoint3)",
+    "type": "waypoint",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "rovers-p01-k2",
+  "domain": "rovers",
+  "base": "rovers:p01.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/rovers/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p01-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p01-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/rovers-p01-k2.pddl",
+  "horizon": 10,
+  "alba_horizon": 14,
+  "lifted_atoms": [
+   {
+    "atom": "(at_rock_sample ?lv1)",
+    "original": "(at_rock_sample waypoint3)",
+    "type": "waypoint",
+    "candidates": 4
+   },
+   {
+    "atom": "(at rover0 ?lv2)",
+    "original": "(at rover0 waypoint3)",
+    "type": "waypoint",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "rovers-p01-k3",
+  "domain": "rovers",
+  "base": "rovers:p01.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/rovers/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p01-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p01-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/rovers-p01-k3.pddl",
+  "horizon": 10,
+  "alba_horizon": 16,
+  "lifted_atoms": [
+   {
+    "atom": "(at_soil_sample ?lv1)",
+    "original": "(at_soil_sample waypoint2)",
+    "type": "waypoint",
+    "candidates": 4
+   },
+   {
+    "atom": "(at_rock_sample ?lv2)",
+    "original": "(at_rock_sample waypoint3)",
+    "type": "waypoint",
+    "candidates": 4
+   },
+   {
+    "atom": "(at rover0 ?lv3)",
+    "original": "(at rover0 waypoint3)",
+    "type": "waypoint",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "rovers-p02-k1",
+  "domain": "rovers",
+  "base": "rovers:p02.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/rovers/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p02-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p02-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/rovers-p02-k1.pddl",
+  "horizon": 8,
+  "alba_horizon": 10,
+  "lifted_atoms": [
+   {
+    "atom": "(available ?lv1)",
+    "original": "(available rover0)",
+    "type": "rover",
+    "candidates": 1
+   }
+  ]
+ },
+ {
+  "name": "rovers-p02-k2",
+  "domain": "rovers",
+  "base": "rovers:p02.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/rovers/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p02-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p02-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/rovers-p02-k2.pddl",
+  "horizon": 8,
+  "alba_horizon": 12,
+  "lifted_atoms": [
+   {
+    "atom": "(at_rock_sample ?lv1)",
+    "original": "(at_rock_sample waypoint0)",
+    "type": "waypoint",
+    "candidates": 4
+   },
+   {
+    "atom": "(available ?lv2)",
+    "original": "(available rover0)",
+    "type": "rover",
+    "candidates": 1
+   }
+  ]
+ },
+ {
+  "name": "rovers-p02-k3",
+  "domain": "rovers",
+  "base": "rovers:p02.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/rovers/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p02-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p02-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/rovers-p02-k3.pddl",
+  "horizon": 8,
+  "alba_horizon": 14,
+  "lifted_atoms": [
+   {
+    "atom": "(at_soil_sample ?lv1)",
+    "original": "(at_soil_sample waypoint0)",
+    "type": "waypoint",
+    "candidates": 4
+   },
+   {
+    "atom": "(at_rock_sample ?lv2)",
+    "original": "(at_rock_sample waypoint0)",
+    "type": "waypoint",
+    "candidates": 4
+   },
+   {
+    "atom": "(empty ?lv3)",
+    "original": "(empty rover0store)",
+    "type": "store",
+    "candidates": 1
+   }
+  ]
+ },
+ {
+  "name": "rovers-p03-k1",
+  "domain": "rovers",
+  "base": "rovers:p03.pddl",
+  "k": 1,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/rovers/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p03-k1.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p03-k1.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/rovers-p03-k1.pddl",
+  "horizon": 11,
+  "alba_horizon": 13,
+  "lifted_atoms": [
+   {
+    "atom": "(at_rock_sample ?lv1)",
+    "original": "(at_rock_sample waypoint2)",
+    "type": "waypoint",
+    "candidates": 4
+   }
+  ]
+ },
+ {
+  "name": "rovers-p03-k2",
+  "domain": "rovers",
+  "base": "rovers:p03.pddl",
+  "k": 2,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/rovers/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p03-k2.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p03-k2.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/rovers-p03-k2.pddl",
+  "horizon": 11,
+  "alba_horizon": 15,
+  "lifted_atoms": [
+   {
+    "atom": "(at_rock_sample ?lv1)",
+    "original": "(at_rock_sample waypoint2)",
+    "type": "waypoint",
+    "candidates": 4
+   },
+   {
+    "atom": "(channel_free ?lv2)",
+    "original": "(channel_free general)",
+    "type": "lander",
+    "candidates": 1
+   }
+  ]
+ },
+ {
+  "name": "rovers-p03-k3",
+  "domain": "rovers",
+  "base": "rovers:p03.pddl",
+  "k": 3,
+  "domain_file": "/home/jmartinpizarro/Desktop/planpilot/benchmarks/rovers/domain.pddl",
+  "ours_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p03-k3.pddl",
+  "ours_lifted": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/ours/rovers-p03-k3.lifted",
+  "alba_problem": "/home/jmartinpizarro/Desktop/planpilot/experiments/lifted_init_2026_12/instances/alba/rovers-p03-k3.pddl",
+  "horizon": 11,
+  "alba_horizon": 17,
+  "lifted_atoms": [
+   {
+    "atom": "(channel_free ?lv1)",
+    "original": "(channel_free general)",
+    "type": "lander",
+    "candidates": 1
+   },
+   {
+    "atom": "(at ?lv2 waypoint3)",
+    "original": "(at rover1 waypoint3)",
+    "type": "rover",
+    "candidates": 2
+   },
+   {
+    "atom": "(available ?lv3)",
+    "original": "(available rover1)",
+    "type": "rover",
+    "candidates": 2
+   }
+  ]
+ }
+]

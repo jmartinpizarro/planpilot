@@ -1,0 +1,20 @@
+{
+ "blocks:probBLOCKS-4-0.pddl": 6,
+ "blocks:probBLOCKS-4-1.pddl": 10,
+ "blocks:probBLOCKS-4-2.pddl": 6,
+ "blocks:probBLOCKS-5-0.pddl": 12,
+ "blocks:probBLOCKS-5-1.pddl": 10,
+ "blocks:probBLOCKS-5-2.pddl": 16,
+ "blocks:probBLOCKS-6-0.pddl": 12,
+ "blocks:probBLOCKS-6-1.pddl": 10,
+ "blocks:probBLOCKS-6-2.pddl": 20,
+ "blocks:probBLOCKS-7-0.pddl": 20,
+ "blocks:probBLOCKS-7-1.pddl": 22,
+ "blocks:probBLOCKS-7-2.pddl": 20,
+ "gripper:prob01.pddl": 11,
+ "gripper:prob02.pddl": 17,
+ "gripper:prob03.pddl": 23,
+ "rovers:p01.pddl": 10,
+ "rovers:p02.pddl": 8,
+ "rovers:p03.pddl": 11
+}

@@ -1,0 +1,5 @@
+(define (problem gripper-prob02-k1-init)
+ (:domain gripper-strips)
+ (:init
+  (at ball2 ?lv1)
+))

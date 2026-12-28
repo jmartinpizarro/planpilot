@@ -1,0 +1,7 @@
+(define (problem rovers-p03-k3-init)
+ (:domain rover)
+ (:init
+  (channel_free ?lv1)
+  (at ?lv2 waypoint3)
+  (available ?lv3)
+))

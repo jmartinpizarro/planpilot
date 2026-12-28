@@ -1,0 +1,5 @@
+(define (problem blocks-probBLOCKS-5-1-k1-init)
+ (:domain blocks)
+ (:init
+  (ontable ?lv1)
+))

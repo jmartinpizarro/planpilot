@@ -1,0 +1,13 @@
+(define (problem blocks-probBLOCKS-5-1-k3)
+ (:domain blocks)
+ (:objects a d c e b)
+ (:init
+  (clear b)
+  (clear c)
+  (ontable d)
+  (ontable e)
+  (on b a)
+  (handempty)
+ )
+ (:goal (and (on d c) (on c b) (on b a) (on a e)))
+)
