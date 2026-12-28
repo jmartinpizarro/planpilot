@@ -40,12 +40,12 @@ def run_fd_translator(domain, instance):
 
     if stderr:
         print(stderr, file=sys.stderr, end="")
-    _, error = process.communicate()
     logging.info(f"translator time: {utils.get_elapsed_time() - time:.2f}s")
 
     logger.info(f"translator return code: {process.returncode}")
     if process.returncode != 0:
-        print(error)
+        # The translator reports most errors (e.g. parse errors) on stdout.
+        print(stdout)
         exit(process.returncode)
 
 
