@@ -1,0 +1,6 @@
+(define (problem driverlog-pfile2-k2-init)
+ (:domain driverlog)
+ (:init
+  (at ?lv1 s0)
+  (empty ?lv2)
+))

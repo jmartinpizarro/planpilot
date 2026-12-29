@@ -1,0 +1,6 @@
+(define (problem no-mprime-prob01-k2-init)
+ (:domain no-mystery-prime-strips)
+ (:init
+  (fuel ?lv1 fuel-1)
+  (fuel ?lv2 fuel-4)
+))

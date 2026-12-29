@@ -1,0 +1,5 @@
+(define (problem zenotravel-pfile3-k1-init)
+ (:domain zeno-travel)
+ (:init
+  (fuel-level ?lv1 fl5)
+))

@@ -1,0 +1,5 @@
+(define (problem no-mystery-prob28-k1-init)
+ (:domain no-mystery-strips)
+ (:init
+  (at ?lv1 brombach)
+))

@@ -1,0 +1,6 @@
+(define (problem no-mystery-prob25-k2-init)
+ (:domain no-mystery-strips)
+ (:init
+  (fuel ?lv1 fuel-2)
+  (fuel ?lv2 fuel-2)
+))

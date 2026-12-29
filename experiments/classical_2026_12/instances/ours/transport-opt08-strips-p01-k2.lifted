@@ -1,0 +1,6 @@
+(define (problem transport-opt08-strips-p01-k2-init)
+ (:domain transport)
+ (:init
+  (capacity ?lv1 capacity-4)
+  (at ?lv2 city-loc-1)
+))

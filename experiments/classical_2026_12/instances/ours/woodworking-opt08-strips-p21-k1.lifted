@@ -1,0 +1,5 @@
+(define (problem woodworking-opt08-strips-p21-k1-init)
+ (:domain woodworking)
+ (:init
+  (available ?lv1)
+))

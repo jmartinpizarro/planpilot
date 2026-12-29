@@ -1,0 +1,7 @@
+(define (problem sokoban-opt08-strips-p05-k3-init)
+ (:domain sokoban-sequential)
+ (:init
+  (clear ?lv1)
+  (clear ?lv2)
+  (clear ?lv3)
+))

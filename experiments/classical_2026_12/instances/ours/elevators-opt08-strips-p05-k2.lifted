@@ -1,0 +1,6 @@
+(define (problem elevators-opt08-strips-p05-k2-init)
+ (:domain elevators-sequencedstrips)
+ (:init
+  (lift-at slow1-0 ?lv1)
+  (passenger-at ?lv2 n1)
+))

@@ -1,0 +1,5 @@
+(define (problem mprime-prob25-k1-init)
+ (:domain mystery-prime-strips)
+ (:init
+  (craves ?lv1 tuna)
+))

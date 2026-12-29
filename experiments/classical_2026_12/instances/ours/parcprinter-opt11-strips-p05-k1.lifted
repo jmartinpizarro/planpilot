@@ -1,0 +1,5 @@
+(define (problem parcprinter-opt11-strips-p05-k1-init)
+ (:domain etipp)
+ (:init
+  (location ?lv1 some_feeder_tray)
+))

@@ -1,0 +1,6 @@
+(define (problem grid-prob01-k2-init)
+ (:domain grid)
+ (:init
+  (locked ?lv1)
+  (at ?lv2 node3-4)
+))

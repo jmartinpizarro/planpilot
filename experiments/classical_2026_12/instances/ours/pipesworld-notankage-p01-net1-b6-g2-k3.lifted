@@ -1,0 +1,7 @@
+(define (problem pipesworld-notankage-p01-net1-b6-g2-k3-init)
+ (:domain pipesworld_strips)
+ (:init
+  (normal ?lv1)
+  (normal ?lv2)
+  (last ?lv3 s13)
+))

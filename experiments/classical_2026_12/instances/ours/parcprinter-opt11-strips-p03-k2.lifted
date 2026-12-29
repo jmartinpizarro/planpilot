@@ -1,0 +1,6 @@
+(define (problem parcprinter-opt11-strips-p03-k2-init)
+ (:domain etipp)
+ (:init
+  (notprintedwith ?lv1 front black)
+  (notprintedwith sheet2 front ?lv2)
+))

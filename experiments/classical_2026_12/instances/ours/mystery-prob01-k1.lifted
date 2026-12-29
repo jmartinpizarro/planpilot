@@ -1,0 +1,5 @@
+(define (problem mystery-prob01-k1-init)
+ (:domain mystery-strips)
+ (:init
+  (locale ?lv1 alsace)
+))

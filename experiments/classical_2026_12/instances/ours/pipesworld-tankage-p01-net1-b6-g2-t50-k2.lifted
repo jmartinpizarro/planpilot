@@ -1,0 +1,6 @@
+(define (problem pipesworld-tankage-p01-net1-b6-g2-t50-k2-init)
+ (:domain pipesworld_strips)
+ (:init
+  (on ?lv1 a3)
+  (first ?lv2 s13)
+))

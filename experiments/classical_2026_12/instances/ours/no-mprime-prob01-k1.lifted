@@ -1,0 +1,5 @@
+(define (problem no-mprime-prob01-k1-init)
+ (:domain no-mystery-prime-strips)
+ (:init
+  (fuel schopfheim ?lv1)
+))

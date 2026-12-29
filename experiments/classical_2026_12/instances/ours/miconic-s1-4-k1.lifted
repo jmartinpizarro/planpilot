@@ -1,0 +1,5 @@
+(define (problem miconic-s1-4-k1-init)
+ (:domain miconic)
+ (:init
+  (lift-at ?lv1)
+))

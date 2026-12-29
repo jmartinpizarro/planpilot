@@ -1,0 +1,6 @@
+(define (problem no-mystery-prob28-k2-init)
+ (:domain no-mystery-strips)
+ (:init
+  (at daemonenrikscha ?lv1)
+  (fuel boetzingen ?lv2)
+))

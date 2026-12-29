@@ -1,0 +1,5 @@
+(define (problem scanalyzer-opt11-strips-p03-k1-init)
+ (:domain scanalyzer3d)
+ (:init
+  (on car-out-3 ?lv1)
+))

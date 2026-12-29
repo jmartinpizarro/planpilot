@@ -1,0 +1,6 @@
+(define (problem depot-pfile1-k2-init)
+ (:domain depot)
+ (:init
+  (at pallet0 ?lv1)
+  (at hoist0 ?lv2)
+))

@@ -1,0 +1,7 @@
+(define (problem woodworking-opt08-strips-p11-k3-init)
+ (:domain woodworking)
+ (:init
+  (available ?lv1)
+  (treatment ?lv2 varnished)
+  (available ?lv3)
+))

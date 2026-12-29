@@ -1,0 +1,5 @@
+(define (problem transport-opt08-strips-p01-k1-init)
+ (:domain transport)
+ (:init
+  (at package-1 ?lv1)
+))

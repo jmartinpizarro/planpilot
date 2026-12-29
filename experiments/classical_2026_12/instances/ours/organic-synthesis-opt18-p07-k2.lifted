@@ -1,0 +1,6 @@
+(define (problem organic-synthesis-opt18-p07-k2-init)
+ (:domain organic-synthesis)
+ (:init
+  (bond ?lv1 c7)
+  (bond o9 ?lv2)
+))

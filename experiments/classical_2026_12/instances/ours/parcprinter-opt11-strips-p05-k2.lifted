@@ -1,0 +1,6 @@
+(define (problem parcprinter-opt11-strips-p05-k2-init)
+ (:domain etipp)
+ (:init
+  (location sheet3 ?lv1)
+  (notprintedwith sheet1 ?lv2 black)
+))

@@ -1,0 +1,5 @@
+(define (problem mprime-prob28-k1-init)
+ (:domain mystery-prime-strips)
+ (:init
+  (locale wurst ?lv1)
+))

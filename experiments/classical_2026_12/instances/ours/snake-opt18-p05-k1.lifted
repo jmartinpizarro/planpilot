@@ -1,0 +1,5 @@
+(define (problem snake-opt18-p05-k1-init)
+ (:domain snake)
+ (:init
+  (blocked ?lv1)
+))

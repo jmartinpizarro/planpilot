@@ -1,0 +1,7 @@
+(define (problem mprime-prob01-k3-init)
+ (:domain mystery-prime-strips)
+ (:init
+  (locale ?lv1 bosnia)
+  (craves rest ?lv2)
+  (locale ?lv3 pennsylvania)
+))

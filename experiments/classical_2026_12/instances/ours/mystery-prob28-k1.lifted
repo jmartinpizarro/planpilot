@@ -1,0 +1,5 @@
+(define (problem mystery-prob28-k1-init)
+ (:domain mystery-strips)
+ (:init
+  (craves ?lv1 wurst)
+))

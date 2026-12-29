@@ -1,0 +1,7 @@
+(define (problem ged-opt14-strips-d-1-2-k3-init)
+ (:domain genome-edit-distance)
+ (:init
+  (normal ?lv1)
+  (normal ?lv2)
+  (cw sub2 ?lv3)
+))

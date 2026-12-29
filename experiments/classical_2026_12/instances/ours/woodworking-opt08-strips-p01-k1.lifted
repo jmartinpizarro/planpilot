@@ -1,0 +1,5 @@
+(define (problem woodworking-opt08-strips-p01-k1-init)
+ (:domain woodworking)
+ (:init
+  (boardsize b0 ?lv1)
+))

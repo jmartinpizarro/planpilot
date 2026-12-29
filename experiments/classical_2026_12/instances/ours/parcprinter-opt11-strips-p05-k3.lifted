@@ -1,0 +1,7 @@
+(define (problem parcprinter-opt11-strips-p05-k3-init)
+ (:domain etipp)
+ (:init
+  (location ?lv1 some_finisher_tray)
+  (location ?lv2 some_feeder_tray)
+  (notprintedwith sheet2 front ?lv3)
+))

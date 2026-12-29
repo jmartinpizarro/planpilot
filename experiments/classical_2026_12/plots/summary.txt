@@ -1,0 +1,66 @@
+time: 262 tasks; ours lower on 67, compilation lower on 195
+memory: 262 tasks; ours lower on 55, compilation lower on 207
+grounding: 341 tasks; ours lower on 28, compilation lower on 313
+cactus: Lifted encoding (ours) 113/346, Compilation 260/346
+
+tasks: 346 in 44 domains
+solved: ours 113, compilation 260, both 111
+same facets (tasks solved by both): 111/111
+
+to check (56):
+  error (ours): ged-opt14-strips-d-1-2-k1  runs/list-facets/ours/ged-opt14-strips-d-1-2-k1
+  error (ours): ged-opt14-strips-d-1-2-k2  runs/list-facets/ours/ged-opt14-strips-d-1-2-k2
+  error (ours): ged-opt14-strips-d-1-2-k3  runs/list-facets/ours/ged-opt14-strips-d-1-2-k3
+  error (ours): ged-opt14-strips-d-1-4-k1  runs/list-facets/ours/ged-opt14-strips-d-1-4-k1
+  error (ours): ged-opt14-strips-d-1-4-k2  runs/list-facets/ours/ged-opt14-strips-d-1-4-k2
+  error (ours): ged-opt14-strips-d-1-4-k3  runs/list-facets/ours/ged-opt14-strips-d-1-4-k3
+  error (ours): ged-opt14-strips-d-2-1-k1  runs/list-facets/ours/ged-opt14-strips-d-2-1-k1
+  error (ours): ged-opt14-strips-d-2-1-k2  runs/list-facets/ours/ged-opt14-strips-d-2-1-k2
+  error (ours): ged-opt14-strips-d-2-1-k3  runs/list-facets/ours/ged-opt14-strips-d-2-1-k3
+  error (ours): hiking-opt14-strips-ptesting-1-2-3-k1  runs/list-facets/ours/hiking-opt14-strips-ptesting-1-2-3-k1
+  error (ours): hiking-opt14-strips-ptesting-1-2-3-k2  runs/list-facets/ours/hiking-opt14-strips-ptesting-1-2-3-k2
+  error (ours): hiking-opt14-strips-ptesting-1-2-3-k3  runs/list-facets/ours/hiking-opt14-strips-ptesting-1-2-3-k3
+  error (ours): hiking-opt14-strips-ptesting-1-2-4-k1  runs/list-facets/ours/hiking-opt14-strips-ptesting-1-2-4-k1
+  error (ours): hiking-opt14-strips-ptesting-1-2-4-k2  runs/list-facets/ours/hiking-opt14-strips-ptesting-1-2-4-k2
+  error (ours): hiking-opt14-strips-ptesting-1-2-4-k3  runs/list-facets/ours/hiking-opt14-strips-ptesting-1-2-4-k3
+  error (ours): hiking-opt14-strips-ptesting-1-2-5-k1  runs/list-facets/ours/hiking-opt14-strips-ptesting-1-2-5-k1
+  error (ours): hiking-opt14-strips-ptesting-1-2-5-k2  runs/list-facets/ours/hiking-opt14-strips-ptesting-1-2-5-k2
+  error (ours): hiking-opt14-strips-ptesting-1-2-5-k3  runs/list-facets/ours/hiking-opt14-strips-ptesting-1-2-5-k3
+  error (ours): mprime-prob01-k1  runs/list-facets/ours/mprime-prob01-k1
+  error (ours): mprime-prob01-k2  runs/list-facets/ours/mprime-prob01-k2
+  error (ours): mprime-prob01-k3  runs/list-facets/ours/mprime-prob01-k3
+  error (ours): mprime-prob25-k1  runs/list-facets/ours/mprime-prob25-k1
+  error (ours): mprime-prob25-k2  runs/list-facets/ours/mprime-prob25-k2
+  error (ours): mprime-prob25-k3  runs/list-facets/ours/mprime-prob25-k3
+  error (ours): mprime-prob28-k1  runs/list-facets/ours/mprime-prob28-k1
+  error (ours): mprime-prob28-k2  runs/list-facets/ours/mprime-prob28-k2
+  error (ours): mprime-prob28-k3  runs/list-facets/ours/mprime-prob28-k3
+  error (ours): organic-synthesis-opt18-p01-k1  runs/list-facets/ours/organic-synthesis-opt18-p01-k1
+  error (ours): organic-synthesis-opt18-p01-k2  runs/list-facets/ours/organic-synthesis-opt18-p01-k2
+  error (ours): organic-synthesis-opt18-p01-k3  runs/list-facets/ours/organic-synthesis-opt18-p01-k3
+  error (ours): organic-synthesis-opt18-p03-k1  runs/list-facets/ours/organic-synthesis-opt18-p03-k1
+  error (ours): organic-synthesis-opt18-p03-k2  runs/list-facets/ours/organic-synthesis-opt18-p03-k2
+  error (ours): organic-synthesis-opt18-p03-k3  runs/list-facets/ours/organic-synthesis-opt18-p03-k3
+  error (ours): organic-synthesis-opt18-p07-k1  runs/list-facets/ours/organic-synthesis-opt18-p07-k1
+  error (ours): organic-synthesis-opt18-p07-k2  runs/list-facets/ours/organic-synthesis-opt18-p07-k2
+  error (ours): organic-synthesis-opt18-p07-k3  runs/list-facets/ours/organic-synthesis-opt18-p07-k3
+  error (ours): snake-opt18-p01-k1  runs/list-facets/ours/snake-opt18-p01-k1
+  error (ours): snake-opt18-p01-k2  runs/list-facets/ours/snake-opt18-p01-k2
+  error (ours): snake-opt18-p01-k3  runs/list-facets/ours/snake-opt18-p01-k3
+  error (ours): snake-opt18-p04-k1  runs/list-facets/ours/snake-opt18-p04-k1
+  error (ours): snake-opt18-p04-k2  runs/list-facets/ours/snake-opt18-p04-k2
+  error (ours): snake-opt18-p04-k3  runs/list-facets/ours/snake-opt18-p04-k3
+  error (ours): snake-opt18-p05-k1  runs/list-facets/ours/snake-opt18-p05-k1
+  error (ours): snake-opt18-p05-k2  runs/list-facets/ours/snake-opt18-p05-k2
+  error (ours): snake-opt18-p05-k3  runs/list-facets/ours/snake-opt18-p05-k3
+  error (ours): tetris-opt14-strips-p02-4-k1  runs/list-facets/ours/tetris-opt14-strips-p02-4-k1
+  error (ours): tetris-opt14-strips-p02-4-k2  runs/list-facets/ours/tetris-opt14-strips-p02-4-k2
+  error (ours): tetris-opt14-strips-p02-4-k3  runs/list-facets/ours/tetris-opt14-strips-p02-4-k3
+  error (ours): tetris-opt14-strips-p03-4-k1  runs/list-facets/ours/tetris-opt14-strips-p03-4-k1
+  error (ours): tetris-opt14-strips-p03-4-k2  runs/list-facets/ours/tetris-opt14-strips-p03-4-k2
+  error (ours): tetris-opt14-strips-p03-4-k3  runs/list-facets/ours/tetris-opt14-strips-p03-4-k3
+  no plan (alba, pipeline bug): tetris-opt14-strips-p03-4-k3
+  error (ours): tetris-opt14-strips-p05-6-k1  runs/list-facets/ours/tetris-opt14-strips-p05-6-k1
+  error (ours): tetris-opt14-strips-p05-6-k2  runs/list-facets/ours/tetris-opt14-strips-p05-6-k2
+  no plan (alba, pipeline bug): tetris-opt14-strips-p05-6-k2
+  error (ours): tetris-opt14-strips-p05-6-k3  runs/list-facets/ours/tetris-opt14-strips-p05-6-k3

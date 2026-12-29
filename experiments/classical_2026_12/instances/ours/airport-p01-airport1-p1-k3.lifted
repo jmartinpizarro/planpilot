@@ -1,0 +1,7 @@
+(define (problem airport-p01-airport1-p1-k3-init)
+ (:domain airport_fixed_structure)
+ (:init
+  (is-moving ?lv1)
+  (not_occupied ?lv2)
+  (not_occupied ?lv3)
+))

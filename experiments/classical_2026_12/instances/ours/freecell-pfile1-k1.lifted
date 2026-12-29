@@ -1,0 +1,5 @@
+(define (problem freecell-pfile1-k1-init)
+ (:domain freecell)
+ (:init
+  (on ?lv1 cluba)
+))

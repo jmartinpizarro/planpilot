@@ -1,0 +1,6 @@
+(define (problem zenotravel-pfile2-k2-init)
+ (:domain zeno-travel)
+ (:init
+  (at ?lv1 city0)
+  (fuel-level plane1 ?lv2)
+))

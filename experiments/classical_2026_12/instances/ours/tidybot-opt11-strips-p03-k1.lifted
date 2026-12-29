@@ -1,0 +1,5 @@
+(define (problem tidybot-opt11-strips-p03-k1-init)
+ (:domain tidybot)
+ (:init
+  (base-obstacle ?lv1 y4)
+))

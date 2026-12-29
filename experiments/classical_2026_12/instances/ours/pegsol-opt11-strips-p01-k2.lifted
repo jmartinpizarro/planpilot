@@ -1,0 +1,6 @@
+(define (problem pegsol-opt11-strips-p01-k2-init)
+ (:domain pegsolitaire-sequential)
+ (:init
+  (free ?lv1)
+  (free ?lv2)
+))

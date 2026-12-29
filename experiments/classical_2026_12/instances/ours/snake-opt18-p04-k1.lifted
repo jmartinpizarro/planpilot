@@ -1,0 +1,5 @@
+(define (problem snake-opt18-p04-k1-init)
+ (:domain snake)
+ (:init
+  (ispoint ?lv1)
+))

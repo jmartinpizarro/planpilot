@@ -1,0 +1,5 @@
+(define (problem nomystery-opt11-strips-p01-k1-init)
+ (:domain transport-strips)
+ (:init
+  (at p1 ?lv1)
+))

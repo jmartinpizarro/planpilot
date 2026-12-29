@@ -1,0 +1,7 @@
+(define (problem tpp-p01-k3-init)
+ (:domain tpp-propositional)
+ (:init
+  (stored goods1 ?lv1)
+  (loaded ?lv2 truck1 level0)
+  (on-sale goods1 market1 ?lv3)
+))

@@ -1,0 +1,7 @@
+(define (problem no-mystery-prob01-k3-init)
+ (:domain no-mystery-strips)
+ (:init
+  (at karfiol ?lv1)
+  (at seitenbacher-muesli ?lv2)
+  (fuel boetzingen ?lv3)
+))

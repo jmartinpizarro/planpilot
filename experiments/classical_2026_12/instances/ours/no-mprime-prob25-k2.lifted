@@ -1,0 +1,6 @@
+(define (problem no-mprime-prob25-k2-init)
+ (:domain no-mystery-prime-strips)
+ (:init
+  (capacity ?lv1 capacity-1)
+  (capacity muellabfuhr ?lv2)
+))

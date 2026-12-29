@@ -1,0 +1,6 @@
+(define (problem rovers-p01-k2-init)
+ (:domain rover)
+ (:init
+  (at_rock_sample ?lv1)
+  (at rover0 ?lv2)
+))

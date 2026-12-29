@@ -1,0 +1,6 @@
+(define (problem visitall-opt11-strips-problem02-half-k2-init)
+ (:domain grid-visit-all)
+ (:init
+  (at-robot ?lv1)
+  (visited ?lv2)
+))

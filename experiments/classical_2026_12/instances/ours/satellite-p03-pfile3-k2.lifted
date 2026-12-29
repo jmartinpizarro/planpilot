@@ -1,0 +1,6 @@
+(define (problem satellite-p03-pfile3-k2-init)
+ (:domain satellite)
+ (:init
+  (pointing satellite0 ?lv1)
+  (pointing satellite1 ?lv2)
+))

@@ -1,0 +1,5 @@
+(define (problem satellite-p02-pfile2-k1-init)
+ (:domain satellite)
+ (:init
+  (power_avail ?lv1)
+))

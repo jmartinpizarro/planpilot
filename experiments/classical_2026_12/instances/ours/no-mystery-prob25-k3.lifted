@@ -1,0 +1,7 @@
+(define (problem no-mystery-prob25-k3-init)
+ (:domain no-mystery-strips)
+ (:init
+  (fuel muellheim ?lv1)
+  (fuel schallstadt ?lv2)
+  (fuel wittlingen ?lv3)
+))

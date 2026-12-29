@@ -1,0 +1,5 @@
+(define (problem tsp-pfile3-k1-init)
+ (:domain tsp)
+ (:init
+  (at ?lv1)
+))

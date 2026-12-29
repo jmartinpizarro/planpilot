@@ -1,0 +1,6 @@
+(define (problem freecell-probfreecell-2-3-k2-init)
+ (:domain freecell)
+ (:init
+  (clear ?lv1)
+  (clear ?lv2)
+))

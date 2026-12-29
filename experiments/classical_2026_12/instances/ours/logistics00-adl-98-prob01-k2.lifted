@@ -1,0 +1,6 @@
+(define (problem logistics00-adl-98-prob01-k2-init)
+ (:domain logistics)
+ (:init
+  (at ?lv1 city6-1)
+  (at ?lv2 city1-1)
+))

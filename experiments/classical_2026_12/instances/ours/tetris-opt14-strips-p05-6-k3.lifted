@@ -1,0 +1,7 @@
+(define (problem tetris-opt14-strips-p05-6-k3-init)
+ (:domain tetris)
+ (:init
+  (clear ?lv1)
+  (clear ?lv2)
+  (clear ?lv3)
+))

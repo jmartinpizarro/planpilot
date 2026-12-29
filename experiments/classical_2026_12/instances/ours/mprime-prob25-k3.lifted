@@ -1,0 +1,7 @@
+(define (problem mprime-prob25-k3-init)
+ (:domain mystery-prime-strips)
+ (:init
+  (craves ?lv1 pistachio)
+  (locale tuna ?lv2)
+  (harmony expectation ?lv3)
+))

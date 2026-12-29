@@ -1,0 +1,5 @@
+(define (problem no-mprime-prob25-k1-init)
+ (:domain no-mystery-prime-strips)
+ (:init
+  (fuel merdingen ?lv1)
+))

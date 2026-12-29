@@ -1,0 +1,7 @@
+(define (problem openstacks-opt08-strips-p01-k3-init)
+ (:domain openstacks-sequencedstrips-nonadl-nonnegated)
+ (:init
+  (waiting ?lv1)
+  (not-made ?lv2)
+  (not-made ?lv3)
+))

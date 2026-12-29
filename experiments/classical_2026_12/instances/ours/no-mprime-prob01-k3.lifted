@@ -1,0 +1,7 @@
+(define (problem no-mprime-prob01-k3-init)
+ (:domain no-mystery-prime-strips)
+ (:init
+  (at ?lv1 muellheim)
+  (at ?lv2 weil)
+  (at ?lv3 weil)
+))

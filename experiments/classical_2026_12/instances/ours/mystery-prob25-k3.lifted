@@ -1,0 +1,7 @@
+(define (problem mystery-prob25-k3-init)
+ (:domain mystery-strips)
+ (:init
+  (craves angina ?lv1)
+  (craves ?lv2 tuna)
+  (craves depression ?lv3)
+))

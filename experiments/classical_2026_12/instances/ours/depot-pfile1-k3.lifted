@@ -1,0 +1,7 @@
+(define (problem depot-pfile1-k3-init)
+ (:domain depot)
+ (:init
+  (clear ?lv1)
+  (available ?lv2)
+  (at ?lv3 distributor0)
+))

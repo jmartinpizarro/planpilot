@@ -1,0 +1,6 @@
+(define (problem woodworking-opt08-strips-p01-k2-init)
+ (:domain woodworking)
+ (:init
+  (empty ?lv1)
+  (surface-condition ?lv2 rough)
+))

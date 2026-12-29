@@ -1,0 +1,7 @@
+(define (problem hanoi-pfile3-k3-init)
+ (:domain hanoi)
+ (:init
+  (clear ?lv1)
+  (on d2 ?lv2)
+  (on ?lv3 d2)
+))

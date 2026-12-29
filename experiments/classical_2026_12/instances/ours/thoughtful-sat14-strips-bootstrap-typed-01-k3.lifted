@@ -1,0 +1,7 @@
+(define (problem thoughtful-sat14-strips-bootstrap-typed-01-k3-init)
+ (:domain thoughtful-typed)
+ (:init
+  (bottomcol ?lv1)
+  (on ?lv2 d4)
+  (clear ?lv3)
+))

@@ -1,0 +1,6 @@
+(define (problem mprime-prob28-k2-init)
+ (:domain mystery-prime-strips)
+ (:init
+  (craves ?lv1 broccoli)
+  (craves ?lv2 muffin)
+))

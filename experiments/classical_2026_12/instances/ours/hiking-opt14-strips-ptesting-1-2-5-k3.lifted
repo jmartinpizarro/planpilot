@@ -1,0 +1,7 @@
+(define (problem hiking-opt14-strips-ptesting-1-2-5-k3-init)
+ (:domain hiking)
+ (:init
+  (at_person guy0 ?lv1)
+  (up ?lv2)
+  (at_car ?lv3 place0)
+))

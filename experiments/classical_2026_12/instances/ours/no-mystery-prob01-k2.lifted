@@ -1,0 +1,6 @@
+(define (problem no-mystery-prob01-k2-init)
+ (:domain no-mystery-strips)
+ (:init
+  (at ?lv1 waldhaus)
+  (fuel ?lv2 fuel-5)
+))

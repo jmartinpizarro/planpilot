@@ -1,0 +1,1049 @@
+{
+ "agricola": {
+  "variants": [
+   "agricola-opt18",
+   "agricola-sat18"
+  ],
+  "used": null,
+  "skipped": {
+   "agricola-opt18": {
+    "problems": {
+     "p01.pddl": "no optimal plan within the limit",
+     "p02.pddl": "no optimal plan within the limit",
+     "p04.pddl": "no optimal plan within the limit",
+     "p03.pddl": "no optimal plan within the limit",
+     "p05.pddl": "no optimal plan within the limit",
+     "p07.pddl": "no optimal plan within the limit",
+     "p06.pddl": "no optimal plan within the limit",
+     "p10.pddl": "no optimal plan within the limit"
+    }
+   },
+   "agricola-sat18": {
+    "problems": {
+     "p11.pddl": "no optimal plan within the limit",
+     "p12.pddl": "no optimal plan within the limit",
+     "p13.pddl": "no optimal plan within the limit",
+     "p14.pddl": "no optimal plan within the limit",
+     "p15.pddl": "no optimal plan within the limit",
+     "p16.pddl": "no optimal plan within the limit",
+     "p17.pddl": "no optimal plan within the limit",
+     "p18.pddl": "no optimal plan within the limit"
+    }
+   }
+  }
+ },
+ "airport": {
+  "variants": [
+   "airport",
+   "airport-adl"
+  ],
+  "used": "airport",
+  "skipped": {},
+  "problems": {
+   "p01-airport1-p1.pddl": "used, H = 8",
+   "p02-airport1-p1.pddl": "used, H = 9",
+   "p03-airport1-p2.pddl": "used, H = 17"
+  }
+ },
+ "assembly": {
+  "variants": [
+   "assembly"
+  ],
+  "used": null,
+  "skipped": {
+   "assembly": "unsupported: :adl forall exists when or imply"
+  }
+ },
+ "barman": {
+  "variants": [
+   "barman-opt11-strips",
+   "barman-opt14-strips",
+   "barman-sat11-strips",
+   "barman-sat14-strips"
+  ],
+  "used": null,
+  "skipped": {
+   "barman-opt11-strips": {
+    "problems": {
+     "pfile01-001.pddl": "no optimal plan within the limit",
+     "pfile01-002.pddl": "no optimal plan within the limit",
+     "pfile01-003.pddl": "no optimal plan within the limit",
+     "pfile01-004.pddl": "no optimal plan within the limit",
+     "pfile02-005.pddl": "no optimal plan within the limit",
+     "pfile02-006.pddl": "no optimal plan within the limit",
+     "pfile02-007.pddl": "no optimal plan within the limit",
+     "pfile02-008.pddl": "no optimal plan within the limit"
+    }
+   },
+   "barman-opt14-strips": {
+    "problems": {
+     "p435.1.pddl": "no optimal plan within the limit",
+     "p435.2.pddl": "no optimal plan within the limit",
+     "p435.3.pddl": "no optimal plan within the limit",
+     "p536.1.pddl": "no optimal plan within the limit",
+     "p536.2.pddl": "no optimal plan within the limit",
+     "p536.3.pddl": "no optimal plan within the limit",
+     "p638.2.pddl": "no optimal plan within the limit",
+     "p638.3.pddl": "no optimal plan within the limit"
+    }
+   },
+   "barman-sat11-strips": {
+    "problems": {
+     "pfile06-022.pddl": "no optimal plan within the limit",
+     "pfile06-021.pddl": "no optimal plan within the limit",
+     "pfile06-023.pddl": "no optimal plan within the limit",
+     "pfile06-024.pddl": "no optimal plan within the limit",
+     "pfile07-025.pddl": "no optimal plan within the limit",
+     "pfile07-028.pddl": "no optimal plan within the limit",
+     "pfile07-026.pddl": "no optimal plan within the limit",
+     "pfile07-027.pddl": "no optimal plan within the limit"
+    }
+   },
+   "barman-sat14-strips": {
+    "problems": {
+     "p3-10-4-13.pddl": "no optimal plan within the limit",
+     "p5-10-4-13.pddl": "no optimal plan within the limit",
+     "p2-10-4-13.pddl": "no optimal plan within the limit",
+     "p4-11-4-14.pddl": "no optimal plan within the limit",
+     "p2-11-4-15.pddl": "no optimal plan within the limit",
+     "p3-11-4-15.pddl": "no optimal plan within the limit",
+     "p1-11-4-15.pddl": "no optimal plan within the limit",
+     "p4-11-4-15.pddl": "no optimal plan within the limit"
+    }
+   }
+  }
+ },
+ "blocks": {
+  "variants": [
+   "blocks",
+   "blocks-3op"
+  ],
+  "used": "blocks",
+  "skipped": {},
+  "problems": {
+   "probBLOCKS-4-1.pddl": "used, H = 10",
+   "probBLOCKS-5-2.pddl": "used, H = 16",
+   "probBLOCKS-4-2.pddl": "used, H = 6"
+  }
+ },
+ "briefcaseworld": {
+  "variants": [
+   "briefcaseworld"
+  ],
+  "used": null,
+  "skipped": {
+   "briefcaseworld": "unsupported: :conditional-effects forall when"
+  }
+ },
+ "caldera": {
+  "variants": [
+   "caldera-opt18",
+   "caldera-sat18",
+   "caldera-split-opt18",
+   "caldera-split-sat18"
+  ],
+  "used": null,
+  "skipped": {
+   "caldera-opt18": "unsupported: :conditional-effects forall when",
+   "caldera-split-opt18": "unsupported: :conditional-effects forall when",
+   "caldera-sat18": "unsupported: :conditional-effects forall when",
+   "caldera-split-sat18": "unsupported: :conditional-effects forall when"
+  }
+ },
+ "cavediving": {
+  "variants": [
+   "cavediving"
+  ],
+  "used": null,
+  "skipped": {
+   "cavediving": "unsupported: :conditional-effects forall when"
+  }
+ },
+ "childsnack": {
+  "variants": [
+   "childsnack-opt14-strips",
+   "childsnack-sat14-strips"
+  ],
+  "used": null,
+  "skipped": {
+   "childsnack-opt14-strips": {
+    "problems": {
+     "child-snack_pfile01.pddl": "no optimal plan within the limit",
+     "child-snack_pfile01-2.pddl": "no optimal plan within the limit",
+     "child-snack_pfile02.pddl": "no optimal plan within the limit",
+     "child-snack_pfile02-2.pddl": "no optimal plan within the limit",
+     "child-snack_pfile03.pddl": "no optimal plan within the limit",
+     "child-snack_pfile03-2.pddl": "no optimal plan within the limit",
+     "child-snack_pfile04.pddl": "no optimal plan within the limit",
+     "child-snack_pfile04-2.pddl": "no optimal plan within the limit"
+    }
+   },
+   "childsnack-sat14-strips": {
+    "problems": {
+     "child-snack_pfile05.pddl": "no optimal plan within the limit",
+     "child-snack_pfile05-2.pddl": "no optimal plan within the limit",
+     "child-snack_pfile06-2.pddl": "no optimal plan within the limit",
+     "child-snack_pfile07-2.pddl": "no optimal plan within the limit",
+     "child-snack_pfile08.pddl": "no optimal plan within the limit",
+     "child-snack_pfile08-2.pddl": "no optimal plan within the limit",
+     "child-snack_pfile09.pddl": "no optimal plan within the limit",
+     "child-snack_pfile09-2.pddl": "no optimal plan within the limit"
+    }
+   }
+  }
+ },
+ "citycar": {
+  "variants": [
+   "citycar-opt14-adl",
+   "citycar-sat14-adl"
+  ],
+  "used": null,
+  "skipped": {
+   "citycar-opt14-adl": "unsupported: :conditional-effects forall when",
+   "citycar-sat14-adl": "unsupported: :conditional-effects forall when"
+  }
+ },
+ "cybersec": {
+  "variants": [
+   "cybersec"
+  ],
+  "used": "cybersec",
+  "skipped": {},
+  "problems": {
+   "p10.pddl": "used, H = 27",
+   "p25.pddl": "used, H = 27",
+   "p11.pddl": "no optimal plan within the limit",
+   "p26.pddl": "no optimal plan within the limit",
+   "p09.pddl": "used, H = 31"
+  }
+ },
+ "data-network": {
+  "variants": [
+   "data-network-opt18",
+   "data-network-sat18"
+  ],
+  "used": null,
+  "skipped": {
+   "data-network-opt18": "unsupported: :adl",
+   "data-network-sat18": "unsupported: :adl"
+  }
+ },
+ "depot": {
+  "variants": [
+   "depot"
+  ],
+  "used": "depot",
+  "skipped": {},
+  "problems": {
+   "pfile1.pddl": "used, H = 10",
+   "pfile2.pddl": "used, H = 15",
+   "pfile3.pddl": "used, H = 27"
+  }
+ },
+ "driverlog": {
+  "variants": [
+   "driverlog"
+  ],
+  "used": "driverlog",
+  "skipped": {},
+  "problems": {
+   "pfile1.pddl": "used, H = 7",
+   "pfile2.pddl": "used, H = 19",
+   "pfile3.pddl": "used, H = 12"
+  }
+ },
+ "elevators": {
+  "variants": [
+   "elevators-00-adl",
+   "elevators-00-full",
+   "elevators-00-strips",
+   "elevators-opt08-strips",
+   "elevators-opt11-strips",
+   "elevators-sat08-strips",
+   "elevators-sat11-strips"
+  ],
+  "used": "elevators-opt08-strips",
+  "skipped": {},
+  "problems": {
+   "p01.pddl": "used, H = 14",
+   "p03.pddl": "used, H = 18",
+   "p05.pddl": "used, H = 21"
+  }
+ },
+ "ferry": {
+  "variants": [
+   "ferry"
+  ],
+  "used": "ferry",
+  "skipped": {},
+  "problems": {
+   "p-10locs-5cars.pddl": "used, H = 18",
+   "p-10locs-6cars.pddl": "used, H = 18",
+   "p-10locs-7cars.pddl": "used, H = 17"
+  }
+ },
+ "flashfill": {
+  "variants": [
+   "flashfill-opt18",
+   "flashfill-sat18"
+  ],
+  "used": null,
+  "skipped": {
+   "flashfill-opt18": "no problems",
+   "flashfill-sat18": "unsupported: :conditional-effects forall when"
+  }
+ },
+ "floortile": {
+  "variants": [
+   "floortile-opt11-strips",
+   "floortile-opt14-strips",
+   "floortile-sat11-strips",
+   "floortile-sat14-strips"
+  ],
+  "used": "floortile-opt11-strips",
+  "skipped": {},
+  "problems": {
+   "opt-p01-001.pddl": "used, H = 23",
+   "opt-p01-002.pddl": "used, H = 24",
+   "opt-p02-003.pddl": "no optimal plan within the limit",
+   "opt-p02-004.pddl": "no optimal plan within the limit",
+   "opt-p03-005.pddl": "no optimal plan within the limit",
+   "opt-p03-006.pddl": "no optimal plan within the limit",
+   "opt-p04-007.pddl": "no optimal plan within the limit",
+   "opt-p04-008.pddl": "no optimal plan within the limit"
+  }
+ },
+ "freecell": {
+  "variants": [
+   "freecell"
+  ],
+  "used": "freecell",
+  "skipped": {},
+  "problems": {
+   "pfile1.pddl": "used, H = 8",
+   "probfreecell-2-3.pddl": "used, H = 8",
+   "probfreecell-2-1.pddl": "used, H = 9"
+  }
+ },
+ "fridge": {
+  "variants": [
+   "fridge"
+  ],
+  "used": null,
+  "skipped": {
+   "fridge": "unsupported: :disjunctive-preconditions forall exists imply"
+  }
+ },
+ "ged": {
+  "variants": [
+   "ged-opt14-strips",
+   "ged-sat14-strips"
+  ],
+  "used": "ged-opt14-strips",
+  "skipped": {},
+  "problems": {
+   "d-1-4.pddl": "used, H = 1",
+   "d-1-2.pddl": "used, H = 1",
+   "d-2-1.pddl": "used, H = 1"
+  }
+ },
+ "grid": {
+  "variants": [
+   "grid"
+  ],
+  "used": "grid",
+  "skipped": {},
+  "problems": {
+   "prob01.pddl": "used, H = 14",
+   "prob02.pddl": "no optimal plan within the limit",
+   "prob03.pddl": "no optimal plan within the limit",
+   "prob04.pddl": "no optimal plan within the limit",
+   "prob05.pddl": "no optimal plan within the limit"
+  }
+ },
+ "gripper": {
+  "variants": [
+   "gripper"
+  ],
+  "used": "gripper",
+  "skipped": {},
+  "problems": {
+   "prob01.pddl": "used, H = 11",
+   "prob02.pddl": "used, H = 17",
+   "prob03.pddl": "used, H = 23"
+  }
+ },
+ "hanoi": {
+  "variants": [
+   "hanoi"
+  ],
+  "used": "hanoi",
+  "skipped": {},
+  "problems": {
+   "pfile1.pddl": "used, H = 1",
+   "pfile2.pddl": "used, H = 3",
+   "pfile3.pddl": "used, H = 7"
+  }
+ },
+ "hiking": {
+  "variants": [
+   "hiking-opt14-strips",
+   "hiking-sat14-strips"
+  ],
+  "used": "hiking-opt14-strips",
+  "skipped": {},
+  "problems": {
+   "ptesting-1-2-3.pddl": "used, H = 11",
+   "ptesting-1-2-4.pddl": "used, H = 17",
+   "ptesting-1-2-5.pddl": "used, H = 25"
+  }
+ },
+ "logistics00": {
+  "variants": [
+   "logistics00"
+  ],
+  "used": "logistics00",
+  "skipped": {},
+  "problems": {
+   "adl-98-prob01.pddl": "used, H = 26",
+   "problogistics-16-0.pddl": "no optimal plan within the limit",
+   "problogistics-16-1.pddl": "no optimal plan within the limit",
+   "problogistics-17-0.pddl": "no optimal plan within the limit",
+   "problogistics-17-1.pddl": "no optimal plan within the limit",
+   "problogistics-18-0.pddl": "no optimal plan within the limit",
+   "problogistics-18-1.pddl": "no optimal plan within the limit",
+   "problogistics-19-0.pddl": "no optimal plan within the limit"
+  }
+ },
+ "logistics98": {
+  "variants": [
+   "logistics98"
+  ],
+  "used": "logistics98",
+  "skipped": {},
+  "problems": {
+   "prob32.pddl": "used, H = 20",
+   "prob31.pddl": "used, H = 13",
+   "prob33.pddl": "used, H = 27"
+  }
+ },
+ "maintenance": {
+  "variants": [
+   "maintenance-opt14-adl",
+   "maintenance-sat14-adl"
+  ],
+  "used": null,
+  "skipped": {
+   "maintenance-opt14-adl": "unsupported: :conditional-effects forall when",
+   "maintenance-sat14-adl": "unsupported: :conditional-effects forall when"
+  }
+ },
+ "miconic": {
+  "variants": [
+   "miconic",
+   "miconic-fulladl",
+   "miconic-simpleadl"
+  ],
+  "used": "miconic",
+  "skipped": {},
+  "problems": {
+   "s1-0.pddl": "used, H = 4",
+   "s1-4.pddl": "used, H = 4",
+   "s1-1.pddl": "used, H = 3"
+  }
+ },
+ "movie": {
+  "variants": [
+   "movie"
+  ],
+  "used": "movie",
+  "skipped": {},
+  "problems": {
+   "prob01.pddl": "used, H = 7",
+   "prob02.pddl": "used, H = 7",
+   "prob03.pddl": "used, H = 7"
+  }
+ },
+ "mprime": {
+  "variants": [
+   "mprime"
+  ],
+  "used": "mprime",
+  "skipped": {},
+  "problems": {
+   "prob25.pddl": "used, H = 4",
+   "prob01.pddl": "used, H = 5",
+   "prob28.pddl": "used, H = 7"
+  }
+ },
+ "mystery": {
+  "variants": [
+   "mystery"
+  ],
+  "used": "mystery",
+  "skipped": {},
+  "problems": {
+   "prob25.pddl": "used, H = 4",
+   "prob01.pddl": "used, H = 5",
+   "prob28.pddl": "used, H = 7"
+  }
+ },
+ "no-mprime": {
+  "variants": [
+   "no-mprime"
+  ],
+  "used": "no-mprime",
+  "skipped": {},
+  "problems": {
+   "prob25.pddl": "used, H = 4",
+   "prob01.pddl": "used, H = 5",
+   "prob35.pddl": "used, H = 5"
+  }
+ },
+ "no-mystery": {
+  "variants": [
+   "no-mystery"
+  ],
+  "used": "no-mystery",
+  "skipped": {},
+  "problems": {
+   "prob25.pddl": "used, H = 4",
+   "prob01.pddl": "used, H = 5",
+   "prob28.pddl": "used, H = 7"
+  }
+ },
+ "nomystery": {
+  "variants": [
+   "nomystery-opt11-strips",
+   "nomystery-sat11-strips"
+  ],
+  "used": "nomystery-opt11-strips",
+  "skipped": {},
+  "problems": {
+   "p11.pddl": "used, H = 12",
+   "p01.pddl": "used, H = 11",
+   "p13.pddl": "used, H = 15"
+  }
+ },
+ "nurikabe": {
+  "variants": [
+   "nurikabe-opt18",
+   "nurikabe-sat18"
+  ],
+  "used": null,
+  "skipped": {
+   "nurikabe-opt18": "unsupported: :conditional-effects forall when",
+   "nurikabe-sat18": "unsupported: :conditional-effects forall when"
+  }
+ },
+ "openstacks": {
+  "variants": [
+   "openstacks",
+   "openstacks-opt08-adl",
+   "openstacks-opt08-strips",
+   "openstacks-opt11-strips",
+   "openstacks-opt14-strips",
+   "openstacks-sat08-adl",
+   "openstacks-sat08-strips",
+   "openstacks-sat11-strips",
+   "openstacks-sat14-strips",
+   "openstacks-strips"
+  ],
+  "used": "openstacks-opt08-strips",
+  "skipped": {
+   "openstacks-opt08-adl": "unsupported: :disjunctive-preconditions forall imply"
+  },
+  "problems": {
+   "p01.pddl": "used, H = 17",
+   "p02.pddl": "used, H = 20",
+   "p03.pddl": "used, H = 23"
+  }
+ },
+ "optical-telegraphs": {
+  "variants": [
+   "optical-telegraphs"
+  ],
+  "used": null,
+  "skipped": {
+   "optical-telegraphs": "unsupported: :derived-predicates :disjunctive-preconditions forall :derived"
+  }
+ },
+ "organic-synthesis": {
+  "variants": [
+   "organic-synthesis-opt18",
+   "organic-synthesis-sat18",
+   "organic-synthesis-split-opt18",
+   "organic-synthesis-split-sat18"
+  ],
+  "used": "organic-synthesis-opt18",
+  "skipped": {},
+  "problems": {
+   "p04.pddl": "no optimal plan within the limit",
+   "p03.pddl": "used, H = 2",
+   "p06.pddl": "no optimal plan within the limit",
+   "p05.pddl": "no optimal plan within the limit",
+   "p01.pddl": "used, H = 1",
+   "p07.pddl": "used, H = 2"
+  }
+ },
+ "parcprinter": {
+  "variants": [
+   "parcprinter-08-strips",
+   "parcprinter-opt11-strips",
+   "parcprinter-sat11-strips"
+  ],
+  "used": "parcprinter-opt11-strips",
+  "skipped": {},
+  "problems": {
+   "p02.pddl": "used, H = 15",
+   "p01.pddl": "no optimal plan within the limit",
+   "p03.pddl": "used, H = 17",
+   "p05.pddl": "used, H = 22"
+  }
+ },
+ "parking": {
+  "variants": [
+   "parking-opt11-strips",
+   "parking-opt14-strips",
+   "parking-sat11-strips",
+   "parking-sat14-strips"
+  ],
+  "used": "parking-opt11-strips",
+  "skipped": {},
+  "problems": {
+   "pfile03-012.pddl": "no optimal plan within the limit",
+   "pfile03-011.pddl": "used, H = 14",
+   "pfile04-014.pddl": "no optimal plan within the limit",
+   "pfile04-015.pddl": "no optimal plan within the limit",
+   "pfile04-016.pddl": "no optimal plan within the limit",
+   "pfile04-013.pddl": "no optimal plan within the limit",
+   "pfile05-017.pddl": "no optimal plan within the limit",
+   "pfile05-018.pddl": "no optimal plan within the limit"
+  }
+ },
+ "pathways": {
+  "variants": [
+   "pathways"
+  ],
+  "used": null,
+  "skipped": {
+   "pathways": "unsupported: :disjunctive-preconditions or"
+  }
+ },
+ "pathways-noneg": {
+  "variants": [
+   "pathways-noneg"
+  ],
+  "used": null,
+  "skipped": {
+   "pathways-noneg": "unsupported: :disjunctive-preconditions or"
+  }
+ },
+ "pegsol": {
+  "variants": [
+   "pegsol-08-strips",
+   "pegsol-opt11-strips",
+   "pegsol-sat11-strips"
+  ],
+  "used": "pegsol-opt11-strips",
+  "skipped": {},
+  "problems": {
+   "p01.pddl": "used, H = 16",
+   "p03.pddl": "used, H = 21",
+   "p02.pddl": "used, H = 24"
+  }
+ },
+ "petri-net-alignment": {
+  "variants": [
+   "petri-net-alignment-opt18",
+   "petri-net-alignment-sat18"
+  ],
+  "used": null,
+  "skipped": {
+   "petri-net-alignment-opt18": {
+    "problems": {
+     "p11.pddl": "no optimal plan within the limit",
+     "p07.pddl": "no optimal plan within the limit",
+     "p06.pddl": "no optimal plan within the limit",
+     "p10.pddl": "no optimal plan within the limit",
+     "p17.pddl": "no optimal plan within the limit",
+     "p01.pddl": "no optimal plan within the limit",
+     "p16.pddl": "no optimal plan within the limit",
+     "p20.pddl": "no optimal plan within the limit"
+    }
+   },
+   "petri-net-alignment-sat18": "no problems"
+  }
+ },
+ "philosophers": {
+  "variants": [
+   "philosophers"
+  ],
+  "used": null,
+  "skipped": {
+   "philosophers": "unsupported: :derived-predicates :disjunctive-preconditions forall :derived"
+  }
+ },
+ "pipesworld": {
+  "variants": [
+   "pipesworld-06"
+  ],
+  "used": "pipesworld-06",
+  "skipped": {},
+  "problems": {
+   "p11.pddl": "no optimal plan within the limit",
+   "p01.pddl": "used, H = 5",
+   "p02.pddl": "used, H = 12",
+   "p31.pddl": "no optimal plan within the limit",
+   "p15.pddl": "no optimal plan within the limit",
+   "p14.pddl": "no optimal plan within the limit",
+   "p17.pddl": "no optimal plan within the limit",
+   "p12.pddl": "no optimal plan within the limit"
+  }
+ },
+ "pipesworld-notankage": {
+  "variants": [
+   "pipesworld-notankage"
+  ],
+  "used": "pipesworld-notankage",
+  "skipped": {},
+  "problems": {
+   "p01-net1-b6-g2.pddl": "used, H = 5",
+   "p02-net1-b6-g4.pddl": "used, H = 12",
+   "p03-net1-b8-g3.pddl": "used, H = 8"
+  }
+ },
+ "pipesworld-tankage": {
+  "variants": [
+   "pipesworld-tankage"
+  ],
+  "used": "pipesworld-tankage",
+  "skipped": {},
+  "problems": {
+   "p11-net2-b10-g2-t30.pddl": "no optimal plan within the limit",
+   "p01-net1-b6-g2-t50.pddl": "used, H = 5",
+   "p02-net1-b6-g4-t50.pddl": "used, H = 12",
+   "p31-net4-b14-g3-t20.pddl": "no optimal plan within the limit",
+   "p15-net2-b14-g4-t30.pddl": "no optimal plan within the limit",
+   "p14-net2-b12-g5-t30.pddl": "no optimal plan within the limit",
+   "p17-net2-b16-g5-t20.pddl": "no optimal plan within the limit",
+   "p12-net2-b10-g4-t60.pddl": "no optimal plan within the limit"
+  }
+ },
+ "psr-large": {
+  "variants": [
+   "psr-large"
+  ],
+  "used": null,
+  "skipped": {
+   "psr-large": "unsupported: :derived-predicates :disjunctive-preconditions forall exists when :derived"
+  }
+ },
+ "psr-middle": {
+  "variants": [
+   "psr-middle"
+  ],
+  "used": null,
+  "skipped": {
+   "psr-middle": "unsupported: :derived-predicates :disjunctive-preconditions forall exists when :derived"
+  }
+ },
+ "psr-small": {
+  "variants": [
+   "psr-small"
+  ],
+  "used": "psr-small",
+  "skipped": {},
+  "problems": {
+   "p01-s2-n1-l2-f50.pddl": "used, H = 8",
+   "p03-s7-n1-l3-f70.pddl": "used, H = 11",
+   "p06-s10-n1-l4-f50.pddl": "used, H = 8"
+  }
+ },
+ "rovers": {
+  "variants": [
+   "rovers",
+   "rovers-02"
+  ],
+  "used": "rovers",
+  "skipped": {},
+  "problems": {
+   "p02.pddl": "used, H = 8",
+   "p01.pddl": "used, H = 10",
+   "p03.pddl": "used, H = 11"
+  }
+ },
+ "satellite": {
+  "variants": [
+   "satellite"
+  ],
+  "used": "satellite",
+  "skipped": {},
+  "problems": {
+   "p01-pfile1.pddl": "used, H = 9",
+   "p02-pfile2.pddl": "used, H = 13",
+   "p03-pfile3.pddl": "used, H = 11"
+  }
+ },
+ "scanalyzer": {
+  "variants": [
+   "scanalyzer-08-strips",
+   "scanalyzer-opt11-strips",
+   "scanalyzer-sat11-strips"
+  ],
+  "used": "scanalyzer-opt11-strips",
+  "skipped": {},
+  "problems": {
+   "p01.pddl": "used, H = 5",
+   "p03.pddl": "used, H = 14",
+   "p02.pddl": "used, H = 10"
+  }
+ },
+ "schedule": {
+  "variants": [
+   "schedule"
+  ],
+  "used": null,
+  "skipped": {
+   "schedule": "unsupported: :conditional-effects forall when"
+  }
+ },
+ "settlers": {
+  "variants": [
+   "settlers-opt18",
+   "settlers-sat18"
+  ],
+  "used": null,
+  "skipped": {
+   "settlers-opt18": "unsupported: :conditional-effects forall when",
+   "settlers-sat18": "unsupported: :conditional-effects forall when"
+  }
+ },
+ "snake": {
+  "variants": [
+   "snake-opt18",
+   "snake-sat18"
+  ],
+  "used": "snake-opt18",
+  "skipped": {},
+  "problems": {
+   "p04.pddl": "used, H = 12",
+   "p05.pddl": "used, H = 17",
+   "p01.pddl": "used, H = 24"
+  }
+ },
+ "sokoban": {
+  "variants": [
+   "sokoban-opt08-strips",
+   "sokoban-opt11-strips",
+   "sokoban-sat08-strips",
+   "sokoban-sat11-strips"
+  ],
+  "used": "sokoban-opt08-strips",
+  "skipped": {},
+  "problems": {
+   "p03.pddl": "optimal length 51",
+   "p02.pddl": "used, H = 35",
+   "p06.pddl": "used, H = 35",
+   "p14.pddl": "optimal length 83",
+   "p01.pddl": "optimal length 49",
+   "p04.pddl": "optimal length 107",
+   "p05.pddl": "used, H = 25"
+  }
+ },
+ "spider": {
+  "variants": [
+   "spider-opt18",
+   "spider-sat18"
+  ],
+  "used": null,
+  "skipped": {
+   "spider-opt18": "unsupported: :conditional-effects when",
+   "spider-sat18": "unsupported: :conditional-effects when"
+  }
+ },
+ "storage": {
+  "variants": [
+   "storage"
+  ],
+  "used": null,
+  "skipped": {
+   "storage": "domain not readable: either types"
+  }
+ },
+ "termes": {
+  "variants": [
+   "termes-opt18",
+   "termes-sat18"
+  ],
+  "used": "termes-opt18",
+  "skipped": {},
+  "problems": {
+   "p01.pddl": "used, H = 36",
+   "p02.pddl": "no optimal plan within the limit",
+   "p11.pddl": "no optimal plan within the limit",
+   "p18.pddl": "no optimal plan within the limit",
+   "p12.pddl": "optimal length 46",
+   "p17.pddl": "no optimal plan within the limit",
+   "p20.pddl": "no optimal plan within the limit",
+   "p03.pddl": "no optimal plan within the limit"
+  }
+ },
+ "tetris": {
+  "variants": [
+   "tetris-opt14-strips",
+   "tetris-sat14-strips"
+  ],
+  "used": "tetris-opt14-strips",
+  "skipped": {},
+  "problems": {
+   "p02-4.pddl": "used, H = 6",
+   "p03-4.pddl": "used, H = 9",
+   "p05-6.pddl": "used, H = 11"
+  }
+ },
+ "thoughtful": {
+  "variants": [
+   "thoughtful-sat14-strips"
+  ],
+  "used": "thoughtful-sat14-strips",
+  "skipped": {},
+  "problems": {
+   "bootstrap-typed-01.pddl": "used, H = 29",
+   "bootstrap-typed-02.pddl": "used, H = 25",
+   "bootstrap-typed-03.pddl": "used, H = 26"
+  }
+ },
+ "tidybot": {
+  "variants": [
+   "tidybot-opt11-strips",
+   "tidybot-opt14-strips",
+   "tidybot-sat11-strips"
+  ],
+  "used": "tidybot-opt11-strips",
+  "skipped": {},
+  "problems": {
+   "p01.pddl": "used, H = 4",
+   "p02.pddl": "used, H = 33",
+   "p03.pddl": "used, H = 16"
+  }
+ },
+ "tpp": {
+  "variants": [
+   "tpp"
+  ],
+  "used": "tpp",
+  "skipped": {},
+  "problems": {
+   "p01.pddl": "used, H = 5",
+   "p02.pddl": "used, H = 8",
+   "p03.pddl": "used, H = 11"
+  }
+ },
+ "transport": {
+  "variants": [
+   "transport-opt08-strips",
+   "transport-opt11-strips",
+   "transport-opt14-strips",
+   "transport-sat08-strips",
+   "transport-sat11-strips",
+   "transport-sat14-strips"
+  ],
+  "used": "transport-opt08-strips",
+  "skipped": {},
+  "problems": {
+   "p01.pddl": "used, H = 5",
+   "p21.pddl": "used, H = 7",
+   "p11.pddl": "used, H = 9"
+  }
+ },
+ "trucks": {
+  "variants": [
+   "trucks",
+   "trucks-strips"
+  ],
+  "used": "trucks-strips",
+  "skipped": {
+   "trucks": "unsupported: :disjunctive-preconditions forall imply"
+  },
+  "problems": {
+   "p01.pddl": "used, H = 13",
+   "p02.pddl": "used, H = 17",
+   "p03.pddl": "used, H = 20"
+  }
+ },
+ "tsp": {
+  "variants": [
+   "tsp"
+  ],
+  "used": "tsp",
+  "skipped": {},
+  "problems": {
+   "pfile1.pddl": "used, H = 1",
+   "pfile2.pddl": "used, H = 2",
+   "pfile3.pddl": "used, H = 3"
+  }
+ },
+ "tyreworld": {
+  "variants": [
+   "tyreworld"
+  ],
+  "used": null,
+  "skipped": {
+   "tyreworld": {
+    "problems": {
+     "pfile1.pddl": "no optimal plan within the limit",
+     "pfile2.pddl": "no optimal plan within the limit",
+     "pfile3.pddl": "no optimal plan within the limit",
+     "pfile4.pddl": "no optimal plan within the limit",
+     "pfile5.pddl": "no optimal plan within the limit",
+     "pfile6.pddl": "no optimal plan within the limit",
+     "pfile7.pddl": "no optimal plan within the limit",
+     "pfile8.pddl": "no optimal plan within the limit"
+    }
+   }
+  }
+ },
+ "visitall": {
+  "variants": [
+   "visitall-opt11-strips",
+   "visitall-opt14-strips",
+   "visitall-sat11-strips",
+   "visitall-sat14-strips"
+  ],
+  "used": "visitall-opt11-strips",
+  "skipped": {},
+  "problems": {
+   "problem02-half.pddl": "used, H = 1",
+   "problem02-full.pddl": "used, H = 3",
+   "problem03-half.pddl": "used, H = 6"
+  }
+ },
+ "woodworking": {
+  "variants": [
+   "woodworking-opt08-strips",
+   "woodworking-opt11-strips",
+   "woodworking-sat08-strips",
+   "woodworking-sat11-strips"
+  ],
+  "used": "woodworking-opt08-strips",
+  "skipped": {},
+  "problems": {
+   "p21.pddl": "used, H = 5",
+   "p11.pddl": "used, H = 7",
+   "p01.pddl": "used, H = 9"
+  }
+ },
+ "zenotravel": {
+  "variants": [
+   "zenotravel"
+  ],
+  "used": "zenotravel",
+  "skipped": {},
+  "problems": {
+   "pfile1.pddl": "used, H = 1",
+   "pfile2.pddl": "used, H = 6",
+   "pfile3.pddl": "used, H = 6"
+  }
+ }
+}

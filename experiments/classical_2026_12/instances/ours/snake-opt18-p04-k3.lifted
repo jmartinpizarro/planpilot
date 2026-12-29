@@ -1,0 +1,7 @@
+(define (problem snake-opt18-p04-k3-init)
+ (:domain snake)
+ (:init
+  (nextsnake pos1-4 ?lv1)
+  (blocked ?lv2)
+  (blocked ?lv3)
+))

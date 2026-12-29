@@ -1,0 +1,5 @@
+(define (problem airport-p03-airport1-p2-k1-init)
+ (:domain airport_fixed_structure)
+ (:init
+  (not_occupied ?lv1)
+))

@@ -1,0 +1,7 @@
+(define (problem mystery-prob01-k3-init)
+ (:domain mystery-strips)
+ (:init
+  (craves ?lv1 pork)
+  (locale rice ?lv2)
+  (locale ?lv3 pennsylvania)
+))

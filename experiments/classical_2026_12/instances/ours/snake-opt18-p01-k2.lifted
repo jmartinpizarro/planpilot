@@ -1,0 +1,6 @@
+(define (problem snake-opt18-p01-k2-init)
+ (:domain snake)
+ (:init
+  (spawn ?lv1)
+  (ispoint ?lv2)
+))

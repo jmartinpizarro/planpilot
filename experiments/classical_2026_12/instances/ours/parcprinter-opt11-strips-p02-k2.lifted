@@ -1,0 +1,6 @@
+(define (problem parcprinter-opt11-strips-p02-k2-init)
+ (:domain upp)
+ (:init
+  (location dummy-sheet ?lv1)
+  (notprintedwith ?lv2 back black)
+))

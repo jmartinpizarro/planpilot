@@ -1,0 +1,5 @@
+(define (problem tidybot-opt11-strips-p02-k1-init)
+ (:domain tidybot)
+ (:init
+  (gripper-empty ?lv1)
+))

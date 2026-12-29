@@ -1,0 +1,6 @@
+(define (problem airport-p02-airport1-p1-k2-init)
+ (:domain airport_fixed_structure)
+ (:init
+  (not_blocked ?lv1 airplane_daewh)
+  (not_occupied ?lv2)
+))

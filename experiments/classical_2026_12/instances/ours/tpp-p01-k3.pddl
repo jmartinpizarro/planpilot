@@ -1,0 +1,12 @@
+(define (problem tpp-p01-k3)
+ (:domain tpp-propositional)
+ (:objects goods1 - goods truck1 - truck market1 - market depot1 - depot level0 level1 - level)
+ (:init
+  (next level1 level0)
+  (ready-to-load goods1 market1 level0)
+  (connected depot1 market1)
+  (connected market1 depot1)
+  (at truck1 depot1)
+ )
+ (:goal (and (stored goods1 level1)))
+)

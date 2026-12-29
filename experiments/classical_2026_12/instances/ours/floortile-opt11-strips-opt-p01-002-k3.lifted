@@ -1,0 +1,7 @@
+(define (problem floortile-opt11-strips-opt-p01-002-k3-init)
+ (:domain floor-tile)
+ (:init
+  (robot-at robot1 ?lv1)
+  (clear ?lv2)
+  (clear ?lv3)
+))

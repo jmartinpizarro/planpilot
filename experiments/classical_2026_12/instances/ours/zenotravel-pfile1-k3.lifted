@@ -1,0 +1,7 @@
+(define (problem zenotravel-pfile1-k3-init)
+ (:domain zeno-travel)
+ (:init
+  (at plane1 ?lv1)
+  (at ?lv2 city0)
+  (at person2 ?lv3)
+))

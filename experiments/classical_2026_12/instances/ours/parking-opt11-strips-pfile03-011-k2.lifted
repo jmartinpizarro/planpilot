@@ -1,0 +1,6 @@
+(define (problem parking-opt11-strips-pfile03-011-k2-init)
+ (:domain parking)
+ (:init
+  (at-curb ?lv1)
+  (at-curb ?lv2)
+))

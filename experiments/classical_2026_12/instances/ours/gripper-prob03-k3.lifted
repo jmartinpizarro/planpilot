@@ -1,0 +1,7 @@
+(define (problem gripper-prob03-k3-init)
+ (:domain gripper-strips)
+ (:init
+  (at ?lv1 rooma)
+  (at ball3 ?lv2)
+  (at ball1 ?lv3)
+))

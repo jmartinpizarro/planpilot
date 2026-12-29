@@ -1,0 +1,7 @@
+(define (problem grid-prob01-k3-init)
+ (:domain grid)
+ (:init
+  (open ?lv1)
+  (open ?lv2)
+  (at ?lv3 node3-4)
+))

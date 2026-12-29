@@ -1,0 +1,6 @@
+(define (problem snake-opt18-p05-k2-init)
+ (:domain snake)
+ (:init
+  (tailsnake ?lv1)
+  (nextsnake ?lv2 pos4-3)
+))

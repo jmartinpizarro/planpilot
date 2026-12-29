@@ -1,0 +1,7 @@
+(define (problem no-mprime-prob35-k3-init)
+ (:domain no-mystery-prime-strips)
+ (:init
+  (fuel bahlingen ?lv1)
+  (fuel ?lv2 fuel-3)
+  (fuel ?lv3 fuel-1)
+))

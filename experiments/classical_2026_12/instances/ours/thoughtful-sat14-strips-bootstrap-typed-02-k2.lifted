@@ -1,0 +1,6 @@
+(define (problem thoughtful-sat14-strips-bootstrap-typed-02-k2-init)
+ (:domain thoughtful-typed)
+ (:init
+  (ontalon h4 ?lv1)
+  (ontalon ?lv2 ha)
+))

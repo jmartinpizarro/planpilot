@@ -1,0 +1,6 @@
+(define (problem logistics98-prob32-k2-init)
+ (:domain logistics-strips)
+ (:init
+  (at ?lv1 city1-2)
+  (at package1 ?lv2)
+))

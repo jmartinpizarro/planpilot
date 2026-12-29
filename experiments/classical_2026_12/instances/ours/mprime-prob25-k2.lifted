@@ -1,0 +1,6 @@
+(define (problem mprime-prob25-k2-init)
+ (:domain mystery-prime-strips)
+ (:init
+  (craves angina ?lv1)
+  (craves rest ?lv2)
+))

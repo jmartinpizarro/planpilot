@@ -5,3 +5,5 @@ instance.lp
 __pycache__/
 .venv/
 experiments/lifted_init_2026_12/runs/
+experiments/classical_2026_12/runs/
+experiments/classical_2026_12/run.out

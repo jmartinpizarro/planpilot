@@ -1,0 +1,5 @@
+(define (problem rovers-p02-k1-init)
+ (:domain rover)
+ (:init
+  (available ?lv1)
+))

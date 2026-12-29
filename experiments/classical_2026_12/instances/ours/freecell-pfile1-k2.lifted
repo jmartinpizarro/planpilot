@@ -1,0 +1,6 @@
+(define (problem freecell-pfile1-k2-init)
+ (:domain freecell)
+ (:init
+  (on ?lv1 diamond2)
+  (colspace ?lv2)
+))

@@ -1,0 +1,5 @@
+(define (problem hanoi-pfile1-k1-init)
+ (:domain hanoi)
+ (:init
+  (clear ?lv1)
+))

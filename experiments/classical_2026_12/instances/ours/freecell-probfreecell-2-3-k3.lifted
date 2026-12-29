@@ -1,0 +1,7 @@
+(define (problem freecell-probfreecell-2-3-k3-init)
+ (:domain freecell)
+ (:init
+  (home ?lv1)
+  (bottomcol ?lv2)
+  (bottomcol ?lv3)
+))

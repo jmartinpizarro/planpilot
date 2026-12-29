@@ -1,0 +1,5 @@
+(define (problem termes-opt18-p01-k1-init)
+ (:domain termes)
+ (:init
+  (height ?lv1 n0)
+))

@@ -1,0 +1,7 @@
+(define (problem woodworking-opt08-strips-p01-k3-init)
+ (:domain woodworking)
+ (:init
+  (empty ?lv1)
+  (available ?lv2)
+  (wood ?lv3 beech)
+))

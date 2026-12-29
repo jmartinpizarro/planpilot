@@ -1,0 +1,6 @@
+(define (problem pipesworld-06-p02-k2-init)
+ (:domain pipesworld_strips)
+ (:init
+  (on ?lv1 a1)
+  (not-occupied ?lv2)
+))

@@ -1,0 +1,5 @@
+(define (problem zenotravel-pfile1-k1-init)
+ (:domain zeno-travel)
+ (:init
+  (at ?lv1 city0)
+))

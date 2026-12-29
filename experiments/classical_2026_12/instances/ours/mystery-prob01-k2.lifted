@@ -1,0 +1,6 @@
+(define (problem mystery-prob01-k2-init)
+ (:domain mystery-strips)
+ (:init
+  (craves ?lv1 pork)
+  (locale pear ?lv2)
+))

@@ -1,0 +1,5 @@
+(define (problem mystery-prob25-k1-init)
+ (:domain mystery-strips)
+ (:init
+  (harmony ?lv1 uranus)
+))

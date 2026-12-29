@@ -1,0 +1,5 @@
+(define (problem ferry-p-10locs-6cars-k1-init)
+ (:domain ferry)
+ (:init
+  (at-ferry ?lv1)
+))
