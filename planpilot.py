@@ -107,10 +107,17 @@ def run_plasp(
             lp_file.write("\n%%%%%%% partial plan encoding\n" + constraints + "\n")
 
         # Now, we run plasp to produce the instance-specific info
-        process = Popen(command, stdout=lp_file, stdin=PIPE, stderr=PIPE, text=True)
+        # (with a lifted initial state its output is completed before writing it).
+        process = Popen(
+            command,
+            stdout=PIPE if lifted_init else lp_file,
+            stdin=PIPE,
+            stderr=PIPE,
+            text=True,
+        )
 
     time = utils.get_elapsed_time()
-    _, error = process.communicate()
+    translation, error = process.communicate()
     logging.info(f"plasp time: {utils.get_elapsed_time() - time:.2f}s")
 
     logger.info(f"plasp return code: {process.returncode}")
@@ -120,9 +127,11 @@ def run_plasp(
 
     if lifted_init:
         from lifted_init import generate_lifted_init
+        from reachability import add_reachability
 
         logger.info(f"Using lifted initial state '{lifted_init}'...")
         with open(lp, "a") as lp_file:
+            lp_file.write(add_reachability(translation))
             lp_file.write("\n%%%%%%% lifted initial state instance\n")
             lp_file.write(generate_lifted_init(lifted_init, instance, domain))
             lp_file.write("\n%%%%%%% lifted initial state encoding\n")

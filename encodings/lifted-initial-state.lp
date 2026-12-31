@@ -31,4 +31,12 @@ candidate(Variable, Object) :-
 % effect and the variable would be left free.
 :- initialState(Variable, value(Variable, true)), not variable(Variable).
 
+% Atoms that may become true from some initial state, ignoring delete effects.
+% The base cases are the initial atoms (reachability.py) and the lifted atoms
+% for every candidate (lifted_init.py). The action/1 rules require their
+% positive preconditions to be reachable, so only useful actions are created.
+reachable(Variable) :-
+    action(Action),
+    postcondition(Action, Effect, Variable, value(Variable, true)).
+
 #show assignment/2.

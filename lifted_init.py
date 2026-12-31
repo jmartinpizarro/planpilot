@@ -349,7 +349,12 @@ def _asp_string(value: str) -> str:
     return '"' + value.replace('"', '\\"') + '"'
 
 
-def _atom_rule(atom: LiftedAtom) -> str:
+def _atom_rules(atom: LiftedAtom) -> list[str]:
+    """Return the initialState/2 rule of a lifted atom and its reachable/1 rule.
+
+    The initial state has the atom for the assigned objects only; reachable/1
+    has it for every candidate, so no initial state is lost (reachability.py).
+    """
     asp_variables: dict[str, str] = {}
     terms = [_asp_string(atom.predicate)]
     for argument in atom.arguments:
@@ -360,12 +365,18 @@ def _atom_rule(atom: LiftedAtom) -> str:
 
     # plasp writes nullary atoms without a tuple: variable("handempty").
     variable = f"variable({terms[0]})" if len(terms) == 1 else "variable((%s))" % ", ".join(terms)
-    body = ", ".join(
-        f"assignment({_asp_string(name)}, {asp_variable})"
-        for name, asp_variable in asp_variables.items()
-    )
-    head = f"initialState({variable}, value({variable}, true))"
-    return f"{head} :- {body}." if body else f"{head}."
+
+    def rule(head: str, binding: str) -> str:
+        body = ", ".join(
+            f"{binding}({_asp_string(name)}, {asp_variable})"
+            for name, asp_variable in asp_variables.items()
+        )
+        return f"{head} :- {body}." if body else f"{head}."
+
+    return [
+        rule(f"initialState({variable}, value({variable}, true))", "assignment"),
+        rule(f"reachable({variable})", "candidate"),
+    ]
 
 
 def to_asp(lifted: LiftedInit) -> str:
@@ -381,7 +392,7 @@ def to_asp(lifted: LiftedInit) -> str:
     # body binds each lifted variable through assignment/2. This works for any
     # arity and avoids reifying atoms and arguments as facts.
     for atom in lifted.atoms:
-        lines.append(_atom_rule(atom))
+        lines.extend(_atom_rules(atom))
 
     return "\n".join(lines) + "\n"
 
