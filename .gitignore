@@ -7,3 +7,4 @@ __pycache__/
 experiments/lifted_init_2026_12/runs/
 experiments/classical_2026_12/runs/
 experiments/classical_2026_12/run.out
+experiments/classical_2026_12/results/*/runs/

@@ -6,9 +6,16 @@
          into assign/apply-assignment actions), then grounded planpilot.py on
          the compiled task. Its time and memory include the compilation.
 
-Every run gets its own directory under runs/, a wall-clock and an address-space
-limit; peak memory is the maximum RSS over the whole process tree. Results are
-appended to results.csv; runs already there are skipped, so the script resumes.
+Every experiment writes to its own directory, results/YYYY-MM-DD_HH-MM-SS/:
+
+  config.json    arguments and git commit of the code that was run
+  results.csv    one row per run
+  progress.log   the lines printed while running
+  runs/          log of every run (not in git)
+
+Runs already in results.csv are skipped, so --out with the directory of an
+interrupted experiment resumes it. Every run has a wall-clock and an address-space
+limit; peak memory is the maximum RSS over the whole process tree.
 After a run, the size of the ground program in the run's .lp file is measured
 with clingo (also when fasb did not finish, as long as the .lp was written).
 """
@@ -26,6 +33,7 @@ import subprocess
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -245,9 +253,34 @@ def run(task, approach, script, args):
         "run_dir": os.path.relpath(run_dir, HERE),
     }
     flag = "  <-- NO PLAN: pipeline bug" if sat == "no" else ""
-    print(f"{status:8s} {wall:8.2f}s {peak:8.1f}MiB  {approach:4s} {task['name']}{flag}",
-          flush=True)
+    say(args, f"{status:8s} {wall:8.2f}s {peak:8.1f}MiB  {approach:4s} {task['name']}{flag}")
     return row
+
+
+def say(args, line):
+    """Prints a line and keeps it in the experiment's progress.log."""
+    print(line, flush=True)
+    with open(args.out / "progress.log", "a") as f:
+        f.write(line + "\n")
+
+
+def write_config(args):
+    """Records what is being run; one entry per start, so resuming adds one."""
+    def git(*command):
+        return subprocess.run(["git", "-C", str(PLANPILOT), *command],
+                              capture_output=True, text=True).stdout.rstrip()
+
+    path = args.out / "config.json"
+    starts = json.loads(path.read_text()) if path.exists() else []
+    starts.append({
+        "started": datetime.now().isoformat(timespec="seconds"),
+        "commit": git("rev-parse", "HEAD"),
+        "uncommitted_changes": git("status", "--porcelain", "--untracked-files=no").splitlines(),
+        "arguments": {k: str(v) if isinstance(v, Path) else v
+                      for k, v in vars(args).items() if k != "script"},
+        "scripts": [str(s) for s in args.script or ["scripts/list-facets.fasb"]],
+    })
+    path.write_text(json.dumps(starts, indent=1) + "\n")
 
 
 def inhibit_sleep():
@@ -274,8 +307,9 @@ def main():
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--instances", type=Path,
                         default=HERE / "instances" / "instances.json")
-    parser.add_argument("--results", type=Path, default=HERE / "results.csv")
-    parser.add_argument("--runs", type=Path, default=HERE / "runs")
+    parser.add_argument("--out", type=Path,
+                        help="experiment directory; an existing one is resumed "
+                             "(default: a new results/YYYY-MM-DD_HH-MM-SS)")
     parser.add_argument("--downward", type=Path, default=DEFAULT_DOWNWARD)
     parser.add_argument("--script", type=Path, action="append",
                         help="fasb script(s), relative to the PlanPilot root "
@@ -290,6 +324,13 @@ def main():
     parser.add_argument("--allow-sleep", action="store_true",
                         help="do not keep the machine awake during the runs")
     args = parser.parse_args()
+    if args.out is None:
+        args.out = HERE / "results" / datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
+    args.out = args.out.resolve()
+    args.out.mkdir(parents=True, exist_ok=True)
+    args.results = args.out / "results.csv"
+    args.runs = args.out / "runs"
+    write_config(args)
     if not args.allow_sleep:
         inhibit_sleep()
 
@@ -308,7 +349,7 @@ def main():
 
     jobs = [(t, a, s) for s in scripts for t in tasks for a in approaches
             if (t["name"], a, s.stem) not in done]
-    print(f"{len(jobs)} runs to do ({len(done)} already in {args.results.name})")
+    say(args, f"{args.out}: {len(jobs)} runs to do ({len(done)} already done)")
 
     with ThreadPoolExecutor(args.jobs) as pool:
         futures = {pool.submit(run, *job, args): job for job in jobs}
@@ -317,7 +358,7 @@ def main():
                 row = future.result()
             except Exception as e:  # noqa: BLE001 - not recorded, so a rerun retries it
                 task, approach, _ = futures[future]
-                print(f"FAILED   {approach:4s} {task['name']}: {e!r}", flush=True)
+                say(args, f"FAILED   {approach:4s} {task['name']}: {e!r}")
                 continue
             with open(args.results, "a", newline="") as f:
                 csv.DictWriter(f, FIELDS).writerow(row)

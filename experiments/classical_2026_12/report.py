@@ -347,7 +347,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--results", type=Path, default=HERE / "results.csv")
-    parser.add_argument("--out-dir", type=Path, default=HERE / "plots")
+    parser.add_argument("--out-dir", type=Path,
+                        help="default: plots/ next to the results file")
     parser.add_argument("--script", default="list-facets")
     parser.add_argument("--time-limit", type=float, default=300)
     parser.add_argument("--memory-limit", type=float, default=2048)
@@ -359,6 +360,8 @@ def main():
                         help="auto: per domain up to 7 domains, else per k")
     parser.add_argument("--no-tex", action="store_true")
     args = parser.parse_args()
+    if args.out_dir is None:
+        args.out_dir = args.results.resolve().parent / "plots"
 
     setup_style(not args.no_tex)
     args.out_dir.mkdir(parents=True, exist_ok=True)
